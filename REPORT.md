@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-01 17:21 IST | **Stocks Scanned:** 2069 NSE Equities
+**Last Updated (IST):** 2026-12-01 17:59 IST | **Stocks Scanned:** 2069 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 3.5%)`
-**Today's Signal Funnel:** Raw Signals (S1: 5 | S2: 5 | S3: 14 | S4: 13) -> Master Clean: 14 -> Fundamental Passed: 12 -> Master Bought: 12
+**Today's Signal Funnel:** Raw Signals (S1: 5 | S2: 5 | S3: 14 | S4: 13) -> Master Clean: 2 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -145,18 +145,18 @@
 | 2026-12-01 | S1_Master_Breakout_VCP | **SHYAMMETL.NS** | MC:38701Cr,PE:29,DE:0.10,Inst:27% | 1390.2 | 1390.2 | 1295.21 | 1580.19 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **AVTNPL.NS** | MC:1551Cr,PE:15,ROE:18%,DE:0.14 | 101.87 | 101.87 | 97.02 | 116.42 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **VMART.NS** | MC:6275Cr,Inst:36% | 788.5 | 788.5 | 763.34 | 863.98 | +0 (+0.0%) |
-| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1136.6 | 1068.4 | 1341.19 | +0 (+0.0%) |
+| 2026-12-01 | CONFLUENCE:S1+S4 | **SCHNEIDER.NS** | MC:27176Cr | 1136.6 | 1136.6 | 1068.4 | 1341.19 | -0 (-0.0%) |
 | 2026-12-01 | S1_Master_Breakout_VCP | **ZENTEC.NS** | MC:17173Cr | 1909.3 | 1909.3 | 1786.02 | 2155.86 | +0 (+0.0%) |
 | 2026-12-01 | S3_Channel_Support_Swing | **JGCHEM.NS** | MC:2002Cr | 510.95 | 510.95 | 482.16 | 622.66 | +0 (+0.0%) |
 | 2026-12-01 | S1_Master_Breakout_VCP | **SBC.NS** | MC:3421Cr | 71.86 | 71.86 | 68.07 | 79.45 | +0 (+0.0%) |
-| 2026-12-01 | S3_Channel_Support_Swing | **TANLA.NS** | MC:8686Cr | 657.8 | 657.8 | 595.84 | 731.56 | +0 (+0.0%) |
+| 2026-12-01 | S3_Channel_Support_Swing | **TANLA.NS** | MC:8686Cr | 657.8 | 657.8 | 595.84 | 731.56 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **NUVAMA.NS** | MC:33977Cr | 1841.0 | 1841.0 | 1783.39 | 2013.84 | +0 (+0.0%) |
 | 2026-12-01 | S3_Channel_Support_Swing | **63MOONS.NS** | MC:3987Cr | 865.4 | 865.4 | 833.98 | 994.95 | +0 (+0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **BBOX.NS** | MC:16609Cr | 935.25 | 935.25 | 879.13 | 1103.6 | +0 (+0.0%) |
-| 2026-12-01 | S3_Channel_Support_Swing | **EDELWEISS.NS** | MC:11549Cr | 122.02 | 122.02 | 117.7 | 138.4 | +0 (+0.0%) |
-| 2026-12-01 | S3_Channel_Support_Swing | **CGCL.NS** | MC:21603Cr | 224.53 | 224.53 | 217.56 | 249.97 | +0 (+0.0%) |
+| 2026-12-01 | S3_Channel_Support_Swing | **EDELWEISS.NS** | MC:11549Cr | 122.02 | 122.02 | 117.7 | 138.4 | -0 (-0.0%) |
+| 2026-12-01 | S3_Channel_Support_Swing | **CGCL.NS** | MC:21603Cr | 224.53 | 224.53 | 217.56 | 249.97 | -0 (-0.0%) |
 | 2026-12-01 | S4_20EMA_Momentum_Pullback | **GESHIP.NS** | MC:21791Cr | 1627.3 | 1627.3 | 1535.49 | 1902.73 | +0 (+0.0%) |
-| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 191.56 | 183.5 | 203.66 | +0 (+0.0%) |
+| 2026-12-01 | S2_MACD_200EMA_Bounce | **CASTROLIND.NS** | MC:18947Cr | 191.56 | 191.56 | 183.5 | 203.66 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
