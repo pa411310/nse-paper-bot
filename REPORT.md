@@ -1,5 +1,5 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-02 17:24 IST | **Stocks Scanned:** 2067 NSE Equities
+**Last Updated (IST):** 2026-12-02 17:54 IST | **Stocks Scanned:** 2067 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
 **Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 8 | S3: 5 | S4: 9) -> Master Clean: 12 -> Fundamental Passed: 0 -> Master Bought: 0
 
