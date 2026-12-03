@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-03 15:37 IST | **Stocks Scanned:** 2066 NSE Equities
+**Last Updated (IST):** 2026-12-03 17:28 IST | **Stocks Scanned:** 2066 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.5%)`
-**Today's Signal Funnel:** Raw Signals (S1: 7 | S2: 3 | S3: 10 | S4: 15) -> Master Clean: 12 -> Fundamental Passed: 4 -> Master Bought: 4
+**Today's Signal Funnel:** Raw Signals (S1: 7 | S2: 3 | S3: 10 | S4: 15) -> Master Clean: 8 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -155,7 +155,7 @@
 | 2026-12-03 | S2_MACD_200EMA_Bounce | **AARTIIND.NS** | MC:16707Cr,PE:28,Inst:24% | 460.6 | 460.6 | 453.9 | 470.64 | +0 (+0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **MEDANTA.NS** | MC:39508Cr,ROE:15%,DE:0.31,Inst:24% | 1469.4 | 1469.4 | 1404.81 | 1663.17 | +0 (+0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **CIPLA.NS** | MC:118274Cr,PE:41,Inst:45% | 1464.0 | 1464.0 | 1415.2 | 1610.39 | +0 (+0.0%) |
-| 2026-12-03 | S4_20EMA_Momentum_Pullback | **DALMIASUG.NS** | MC:4099Cr,PE:17,DE:0.17 | 506.55 | 506.55 | 476.16 | 597.73 | +0 (+0.0%) |
+| 2026-12-03 | S4_20EMA_Momentum_Pullback | **DALMIASUG.NS** | MC:4099Cr,PE:17,DE:0.17 | 506.55 | 506.55 | 476.16 | 597.73 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -434,24 +434,24 @@
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **SUNFLAG.NS** | 394.85 | 394.25 | 376.1 | 451.1 | -30 (-0.1%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **NETWEB.NS** | 4466.4 | 4478.4 | 4198.42 | 5270.35 | +48 (+0.3%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **QUESS.NS** | 336.7 | 337.55 | 316.9 | 396.1 | +50 (+0.2%) |
-| 2026-12-03 | S1_Master_Breakout_VCP | **ARFIN.NS** | 109.03 | 109.03 | 99.82 | 127.44 | +0 (+0.0%) |
+| 2026-12-03 | S1_Master_Breakout_VCP | **ARFIN.NS** | 109.03 | 109.03 | 99.82 | 127.44 | -0 (-0.0%) |
 | 2026-12-03 | S1_Master_Breakout_VCP | **SUNFLAG.NS** | 394.25 | 394.25 | 362.96 | 456.83 | +0 (+0.0%) |
-| 2026-12-03 | S1_Master_Breakout_VCP | **INDGN.NS** | 684.6 | 684.6 | 644.96 | 763.88 | +0 (+0.0%) |
-| 2026-12-03 | S1_Master_Breakout_VCP | **NETWEB.NS** | 4478.4 | 4478.4 | 4136.15 | 5162.9 | +0 (+0.0%) |
-| 2026-12-03 | S1_Master_Breakout_VCP | **KAJARIACER.NS** | 1249.1 | 1249.1 | 1184.35 | 1378.6 | +0 (+0.0%) |
+| 2026-12-03 | S1_Master_Breakout_VCP | **INDGN.NS** | 684.6 | 684.6 | 644.96 | 763.88 | -0 (-0.0%) |
+| 2026-12-03 | S1_Master_Breakout_VCP | **NETWEB.NS** | 4478.4 | 4478.4 | 4136.15 | 5162.9 | -0 (-0.0%) |
+| 2026-12-03 | S1_Master_Breakout_VCP | **KAJARIACER.NS** | 1249.1 | 1249.1 | 1184.35 | 1378.6 | -0 (-0.0%) |
 | 2026-12-03 | S2_MACD_200EMA_Bounce | **BOSCH-HCIL.NS** | 1757.4 | 1757.4 | 1616.81 | 1968.29 | +0 (+0.0%) |
 | 2026-12-03 | S2_MACD_200EMA_Bounce | **AARTIIND.NS** | 460.6 | 460.6 | 453.9 | 470.64 | +0 (+0.0%) |
-| 2026-12-03 | S3_Channel_Support_Swing | **TITAN.NS** | 4612.4 | 4612.4 | 4382.07 | 5006.03 | +0 (+0.0%) |
+| 2026-12-03 | S3_Channel_Support_Swing | **TITAN.NS** | 4612.4 | 4612.4 | 4382.07 | 5006.03 | -0 (-0.0%) |
 | 2026-12-03 | S3_Channel_Support_Swing | **ADANIPOWER.NS** | 200.0 | 200.0 | 190.12 | 214.0 | +0 (+0.0%) |
-| 2026-12-03 | S3_Channel_Support_Swing | **PNBGILTS.NS** | 78.89 | 78.89 | 74.48 | 83.61 | +0 (+0.0%) |
+| 2026-12-03 | S3_Channel_Support_Swing | **PNBGILTS.NS** | 78.89 | 78.89 | 74.48 | 83.61 | -0 (-0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **SKIPPER.NS** | 530.25 | 530.25 | 508.22 | 596.35 | +0 (+0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **MEDANTA.NS** | 1469.4 | 1469.4 | 1404.81 | 1663.17 | +0 (+0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **CIPLA.NS** | 1464.0 | 1464.0 | 1415.2 | 1610.39 | +0 (+0.0%) |
-| 2026-12-03 | S4_20EMA_Momentum_Pullback | **FSL.NS** | 287.65 | 287.65 | 270.42 | 339.34 | +0 (+0.0%) |
+| 2026-12-03 | S4_20EMA_Momentum_Pullback | **FSL.NS** | 287.65 | 287.65 | 270.42 | 339.34 | -0 (-0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **JAYNECOIND.NS** | 92.48 | 92.48 | 88.08 | 105.68 | +0 (+0.0%) |
-| 2026-12-03 | S4_20EMA_Momentum_Pullback | **AXISCADES.NS** | 1924.6 | 1924.6 | 1878.92 | 2061.64 | +0 (+0.0%) |
+| 2026-12-03 | S4_20EMA_Momentum_Pullback | **AXISCADES.NS** | 1924.6 | 1924.6 | 1878.92 | 2061.64 | -0 (-0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **LMW.NS** | 17830.0 | 17830.0 | 16943.85 | 20488.45 | +0 (+0.0%) |
-| 2026-12-03 | S4_20EMA_Momentum_Pullback | **DALMIASUG.NS** | 506.55 | 506.55 | 476.16 | 597.73 | +0 (+0.0%) |
+| 2026-12-03 | S4_20EMA_Momentum_Pullback | **DALMIASUG.NS** | 506.55 | 506.55 | 476.16 | 597.73 | -0 (-0.0%) |
 | 2026-12-03 | S4_20EMA_Momentum_Pullback | **CEIGALL.NS** | 384.1 | 384.1 | 370.06 | 426.21 | +0 (+0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
