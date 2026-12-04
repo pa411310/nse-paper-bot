@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-04 16:07 IST | **Stocks Scanned:** 2067 NSE Equities
+**Last Updated (IST):** 2026-12-04 16:44 IST | **Stocks Scanned:** 2067 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.7%)`
-**Today's Signal Funnel:** Raw Signals (S1: 11 | S2: 3 | S3: 17 | S4: 21) -> Master Clean: 22 -> Fundamental Passed: 9 -> Master Bought: 9
+**Today's Signal Funnel:** Raw Signals (S1: 11 | S2: 3 | S3: 17 | S4: 21) -> Master Clean: 13 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -160,14 +160,14 @@
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **AURUM.NS** | MC:2158Cr,DE:0.21 | 224.14 | 221.15 | 214.83 | 252.07 | -667 (-1.3%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **HINDPETRO.NS** | MC:80953Cr,Inst:29% | 380.55 | 379.65 | 362.11 | 400.55 | -118 (-0.2%) |
 | 2026-12-04 | CONFLUENCE:S1+S4 | **STARHEALTH.NS** | MC:34656Cr,PE:33,DE:0.72,Inst:25% | 589.0 | 589.0 | 554.1 | 693.69 | +0 (+0.0%) |
-| 2026-12-04 | CONFLUENCE:S1+S4 | **TATVA.NS** | MC:4070Cr,DE:0.21 | 1740.2 | 1740.2 | 1658.25 | 2030.42 | +0 (+0.0%) |
-| 2026-12-04 | S3_Channel_Support_Swing | **CEMPRO.NS** | MC:23635Cr,PE:35,ROE:27%,DE:0.35,Inst:13% | 1281.6 | 1281.6 | 1214.81 | 1442.63 | +0 (+0.0%) |
+| 2026-12-04 | CONFLUENCE:S1+S4 | **TATVA.NS** | MC:4070Cr,DE:0.21 | 1740.2 | 1740.2 | 1658.25 | 2030.42 | -0 (-0.0%) |
+| 2026-12-04 | S3_Channel_Support_Swing | **CEMPRO.NS** | MC:23635Cr,PE:35,ROE:27%,DE:0.35,Inst:13% | 1281.6 | 1281.6 | 1214.81 | 1442.63 | -0 (-0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **HEROMOTOCO.NS** | MC:108347Cr,PE:18,ROE:27%,DE:0.06,Inst:39% | 5413.0 | 5413.0 | 5128.83 | 5789.52 | +0 (+0.0%) |
-| 2026-12-04 | S3_Channel_Support_Swing | **SANATHAN.NS** | MC:4741Cr,DE:0.73,Inst:13% | 561.8 | 561.8 | 527.14 | 611.28 | +0 (+0.0%) |
+| 2026-12-04 | S3_Channel_Support_Swing | **SANATHAN.NS** | MC:4741Cr,DE:0.73,Inst:13% | 561.8 | 561.8 | 527.14 | 611.28 | -0 (-0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **KTKBANK.NS** | MC:12163Cr,Inst:23% | 321.45 | 321.45 | 306.05 | 367.09 | +0 (+0.0%) |
 | 2026-12-04 | S2_MACD_200EMA_Bounce | **LLOYDSENGG.NS** | MC:12988Cr,DE:0.15 | 83.47 | 83.47 | 76.79 | 93.49 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **SIMPLEXINF.NS** | MC:2461Cr,PE:39 | 301.25 | 301.25 | 286.8 | 344.59 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | MC:2804Cr,DE:0.19 | 322.9 | 322.9 | 313.68 | 350.56 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | MC:2804Cr,DE:0.19 | 322.9 | 322.9 | 313.68 | 350.56 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -477,21 +477,21 @@
 | 2026-12-04 | S1_Master_Breakout_VCP | **STARHEALTH.NS** | 589.0 | 589.0 | 552.45 | 662.1 | +0 (+0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **RPEL.NS** | 2058.8 | 2058.8 | 1893.08 | 2390.25 | +0 (+0.0%) |
 | 2026-12-04 | S1_Master_Breakout_VCP | **JAYNECOIND.NS** | 94.51 | 94.51 | 88.47 | 106.58 | +0 (+0.0%) |
-| 2026-12-04 | S1_Master_Breakout_VCP | **GROWW.NS** | 241.09 | 241.09 | 225.58 | 272.11 | +0 (+0.0%) |
-| 2026-12-04 | S1_Master_Breakout_VCP | **TATVA.NS** | 1740.2 | 1740.2 | 1595.09 | 2030.42 | +0 (+0.0%) |
+| 2026-12-04 | S1_Master_Breakout_VCP | **GROWW.NS** | 241.09 | 241.09 | 225.58 | 272.11 | -0 (-0.0%) |
+| 2026-12-04 | S1_Master_Breakout_VCP | **TATVA.NS** | 1740.2 | 1740.2 | 1595.09 | 2030.42 | -0 (-0.0%) |
 | 2026-12-04 | S2_MACD_200EMA_Bounce | **LLOYDSENGG.NS** | 83.47 | 83.47 | 76.79 | 93.49 | +0 (+0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **KTKBANK.NS** | 321.45 | 321.45 | 306.05 | 367.09 | +0 (+0.0%) |
-| 2026-12-04 | S3_Channel_Support_Swing | **CEMPRO.NS** | 1281.6 | 1281.6 | 1214.81 | 1442.63 | +0 (+0.0%) |
-| 2026-12-04 | S3_Channel_Support_Swing | **SANATHAN.NS** | 561.8 | 561.8 | 527.14 | 611.28 | +0 (+0.0%) |
+| 2026-12-04 | S3_Channel_Support_Swing | **CEMPRO.NS** | 1281.6 | 1281.6 | 1214.81 | 1442.63 | -0 (-0.0%) |
+| 2026-12-04 | S3_Channel_Support_Swing | **SANATHAN.NS** | 561.8 | 561.8 | 527.14 | 611.28 | -0 (-0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **RPSGVENT.NS** | 850.15 | 850.15 | 815.36 | 939.51 | +0 (+0.0%) |
 | 2026-12-04 | S3_Channel_Support_Swing | **HEROMOTOCO.NS** | 5413.0 | 5413.0 | 5128.83 | 5789.52 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **DIACABS.NS** | 381.95 | 381.95 | 362.64 | 439.89 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **CORONA.NS** | 2364.6 | 2364.6 | 2222.72 | 2790.23 | +0 (+0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **STARHEALTH.NS** | 589.0 | 589.0 | 554.1 | 693.69 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **TATVA.NS** | 1740.2 | 1740.2 | 1658.25 | 1986.05 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **TATVA.NS** | 1740.2 | 1740.2 | 1658.25 | 1986.05 | -0 (-0.0%) |
 | 2026-12-04 | S4_20EMA_Momentum_Pullback | **SIMPLEXINF.NS** | 301.25 | 301.25 | 286.8 | 344.59 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | 322.9 | 322.9 | 313.68 | 350.56 | +0 (+0.0%) |
-| 2026-12-04 | S4_20EMA_Momentum_Pullback | **MAXESTATES.NS** | 605.3 | 605.3 | 579.74 | 681.97 | +0 (+0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | 322.9 | 322.9 | 313.68 | 350.56 | -0 (-0.0%) |
+| 2026-12-04 | S4_20EMA_Momentum_Pullback | **MAXESTATES.NS** | 605.3 | 605.3 | 579.74 | 681.97 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
