@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-07 16:21 IST | **Stocks Scanned:** 2073 NSE Equities
+**Last Updated (IST):** 2026-12-07 16:51 IST | **Stocks Scanned:** 2073 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Today's Signal Funnel:** Raw Signals (S1: 12 | S2: 2 | S3: 19 | S4: 16) -> Master Clean: 13 -> Fundamental Passed: 3 -> Master Bought: 3
+**Today's Signal Funnel:** Raw Signals (S1: 12 | S2: 2 | S3: 19 | S4: 16) -> Master Clean: 10 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -509,11 +509,11 @@
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **RBA.NS** | 95.31 | 96.12 | 89.59 | 112.47 | +169 (+0.8%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **MANGLMCEM.NS** | 955.95 | 957.05 | 901.0 | 1120.8 | +22 (+0.1%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **JYOTICNC.NS** | 1183.5 | 1183.5 | 1093.51 | 1363.48 | +0 (+0.0%) |
-| 2026-12-07 | S1_Master_Breakout_VCP | **TI.NS** | 570.85 | 570.85 | 530.02 | 652.51 | +0 (+0.0%) |
+| 2026-12-07 | S1_Master_Breakout_VCP | **TI.NS** | 570.85 | 570.85 | 530.02 | 652.51 | -0 (-0.0%) |
 | 2026-12-07 | S1_Master_Breakout_VCP | **BECTORFOOD.NS** | 234.74 | 234.74 | 216.58 | 271.06 | +0 (+0.0%) |
-| 2026-12-07 | S1_Master_Breakout_VCP | **MANGLMCEM.NS** | 957.05 | 957.05 | 895.06 | 1081.02 | +0 (+0.0%) |
+| 2026-12-07 | S1_Master_Breakout_VCP | **MANGLMCEM.NS** | 957.05 | 957.05 | 895.06 | 1081.02 | -0 (-0.0%) |
 | 2026-12-07 | S2_MACD_200EMA_Bounce | **KPIL.NS** | 1327.5 | 1327.5 | 1288.39 | 1386.17 | +0 (+0.0%) |
-| 2026-12-07 | S3_Channel_Support_Swing | **AAREYDRUGS.NS** | 106.78 | 106.78 | 98.61 | 115.73 | +0 (+0.0%) |
+| 2026-12-07 | S3_Channel_Support_Swing | **AAREYDRUGS.NS** | 106.78 | 106.78 | 98.61 | 115.73 | -0 (-0.0%) |
 | 2026-12-07 | S3_Channel_Support_Swing | **ASKAUTOLTD.NS** | 618.5 | 618.5 | 587.02 | 649.49 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **DIXON.NS** | 13477.0 | 13477.0 | 12668.38 | 15902.86 | +0 (+0.0%) |
 | 2026-12-07 | S4_20EMA_Momentum_Pullback | **STYLAMIND.NS** | 3362.6 | 3362.6 | 3187.01 | 3889.38 | +0 (+0.0%) |
