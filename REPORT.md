@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-08 16:08 IST | **Stocks Scanned:** 2071 NSE Equities
+**Last Updated (IST):** 2026-12-08 16:43 IST | **Stocks Scanned:** 2071 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Today's Signal Funnel:** Raw Signals (S1: 6 | S2: 5 | S3: 10 | S4: 18) -> Master Clean: 15 -> Fundamental Passed: 3 -> Master Bought: 3
+**Today's Signal Funnel:** Raw Signals (S1: 6 | S2: 5 | S3: 10 | S4: 18) -> Master Clean: 12 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -168,9 +168,9 @@
 | 2026-12-08 | S3_Channel_Support_Swing | **GPPL.NS** | MC:8111Cr,PE:14,ROE:23%,Inst:26% | 167.72 | 168.07 | 161.25 | 180.07 | +104 (+0.2%) |
 | 2026-12-08 | S3_Channel_Support_Swing | **ISGEC.NS** | MC:7234Cr,PE:30,DE:0.26,Inst:11% | 983.9 | 982.1 | 927.28 | 1033.56 | -90 (-0.2%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **KRISHANA.NS** | MC:7564Cr,PE:31,ROE:43% | 244.61 | 245.09 | 239.69 | 259.37 | +98 (+0.2%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | MC:5286Cr,PE:30,ROE:16%,Inst:29% | 201.51 | 201.51 | 189.42 | 237.78 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | MC:5286Cr,PE:30,ROE:16%,Inst:29% | 201.51 | 201.51 | 189.42 | 237.78 | -0 (-0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **JINDALSTEL.NS** | MC:117260Cr,PE:41,DE:0.42,Inst:23% | 1151.9 | 1151.9 | 1102.86 | 1299.02 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | MC:6454Cr,PE:34,DE:0.63,Inst:22% | 470.55 | 470.55 | 442.88 | 553.57 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | MC:6454Cr,PE:34,DE:0.63,Inst:22% | 470.55 | 470.55 | 442.88 | 553.57 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -519,15 +519,15 @@
 | 2026-12-08 | S1_Master_Breakout_VCP | **TITAN.NS** | 4828.7 | 4828.7 | 4584.25 | 5317.6 | +0 (+0.0%) |
 | 2026-12-08 | S1_Master_Breakout_VCP | **CPPLUS.NS** | 4524.6 | 4524.6 | 4193.32 | 5187.16 | +0 (+0.0%) |
 | 2026-12-08 | S3_Channel_Support_Swing | **AMAGI.NS** | 564.2 | 564.2 | 524.35 | 602.12 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | 201.51 | 201.51 | 189.42 | 237.78 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROLEXRINGS.NS** | 201.51 | 201.51 | 189.42 | 237.78 | -0 (-0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **SATIN.NS** | 246.61 | 246.61 | 231.81 | 291.0 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | 4524.6 | 4524.6 | 4253.12 | 5339.03 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **GVT&D.NS** | 4275.0 | 4275.0 | 4080.78 | 4857.66 | +0 (+0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **JINDALSTEL.NS** | 1151.9 | 1151.9 | 1102.86 | 1299.02 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROTO.NS** | 72.27 | 72.27 | 68.32 | 84.12 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | 470.55 | 470.55 | 442.88 | 553.57 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **ROTO.NS** | 72.27 | 72.27 | 68.32 | 84.12 | -0 (-0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUPRAJIT.NS** | 470.55 | 470.55 | 442.88 | 553.57 | -0 (-0.0%) |
 | 2026-12-08 | S4_20EMA_Momentum_Pullback | **SHILPAMED.NS** | 919.2 | 919.2 | 898.33 | 981.82 | +0 (+0.0%) |
-| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUDARSCHEM.NS** | 1151.7 | 1151.7 | 1104.25 | 1294.06 | +0 (+0.0%) |
+| 2026-12-08 | S4_20EMA_Momentum_Pullback | **SUDARSCHEM.NS** | 1151.7 | 1151.7 | 1104.25 | 1294.06 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
