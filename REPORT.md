@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-09 16:51 IST | **Stocks Scanned:** 2071 NSE Equities
+**Last Updated (IST):** 2026-12-09 17:23 IST | **Stocks Scanned:** 2071 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.7%)`
-**Today's Signal Funnel:** Raw Signals (S1: 9 | S2: 4 | S3: 15 | S4: 22) -> Master Clean: 21 -> Fundamental Passed: 4 -> Master Bought: 4
+**Today's Signal Funnel:** Raw Signals (S1: 9 | S2: 4 | S3: 15 | S4: 22) -> Master Clean: 17 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -174,10 +174,10 @@
 | 2026-12-09 | S3_Channel_Support_Swing | **MOLDTKPAC.NS** | MC:2162Cr,PE:26,DE:0.28,Inst:25% | 328.55 | 321.6 | 312.13 | 362.34 | -1056 (-2.1%) |
 | 2026-12-09 | S3_Channel_Support_Swing | **STEELCAS.NS** | MC:3572Cr,PE:39,ROE:23% | 353.05 | 353.25 | 334.09 | 394.55 | +28 (+0.1%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **JSWINFRA.NS** | MC:81146Cr,DE:0.45,Inst:16% | 349.5 | 348.6 | 331.75 | 402.75 | -129 (-0.3%) |
-| 2026-12-09 | CONFLUENCE:S1+S4 | **BLSE.NS** | MC:2907Cr | 160.18 | 160.18 | 150.57 | 189.01 | +0 (+0.0%) |
+| 2026-12-09 | CONFLUENCE:S1+S4 | **BLSE.NS** | MC:2907Cr | 160.18 | 160.18 | 150.57 | 189.01 | -0 (-0.0%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **CHALET.NS** | MC:19386Cr,PE:33,ROE:16%,DE:0.70,Inst:27% | 885.25 | 885.25 | 855.9 | 973.29 | +0 (+0.0%) |
-| 2026-12-09 | S3_Channel_Support_Swing | **MINDACORP.NS** | MC:17242Cr,PE:30,ROE:20%,DE:0.55,Inst:27% | 709.55 | 709.55 | 682.08 | 755.22 | +0 (+0.0%) |
-| 2026-12-09 | S4_20EMA_Momentum_Pullback | **GALAPREC.NS** | MC:1556Cr,PE:38,DE:0.11 | 1214.7 | 1214.7 | 1143.55 | 1428.15 | +0 (+0.0%) |
+| 2026-12-09 | S3_Channel_Support_Swing | **MINDACORP.NS** | MC:17242Cr,PE:30,ROE:20%,DE:0.55,Inst:27% | 709.55 | 709.55 | 682.08 | 755.22 | -0 (-0.0%) |
+| 2026-12-09 | S4_20EMA_Momentum_Pullback | **GALAPREC.NS** | MC:1556Cr,PE:38,DE:0.11 | 1214.7 | 1214.7 | 1143.55 | 1428.15 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -556,14 +556,14 @@
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **ENGINERSIN.NS** | 319.65 | 318.15 | 300.47 | 377.19 | -93 (-0.5%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **ZYDUSLIFE.NS** | 1228.8 | 1230.0 | 1186.02 | 1357.14 | +19 (+0.1%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **GPPL.NS** | 173.09 | 172.77 | 165.44 | 196.04 | -37 (-0.2%) |
-| 2026-12-09 | S1_Master_Breakout_VCP | **BLSE.NS** | 160.18 | 160.18 | 149.36 | 181.82 | +0 (+0.0%) |
-| 2026-12-09 | S1_Master_Breakout_VCP | **ENGINERSIN.NS** | 318.15 | 318.15 | 293.2 | 368.04 | +0 (+0.0%) |
-| 2026-12-09 | S3_Channel_Support_Swing | **MINDACORP.NS** | 709.55 | 709.55 | 682.08 | 755.22 | +0 (+0.0%) |
-| 2026-12-09 | S4_20EMA_Momentum_Pullback | **BLSE.NS** | 160.18 | 160.18 | 150.57 | 189.01 | +0 (+0.0%) |
+| 2026-12-09 | S1_Master_Breakout_VCP | **BLSE.NS** | 160.18 | 160.18 | 149.36 | 181.82 | -0 (-0.0%) |
+| 2026-12-09 | S1_Master_Breakout_VCP | **ENGINERSIN.NS** | 318.15 | 318.15 | 293.2 | 368.04 | -0 (-0.0%) |
+| 2026-12-09 | S3_Channel_Support_Swing | **MINDACORP.NS** | 709.55 | 709.55 | 682.08 | 755.22 | -0 (-0.0%) |
+| 2026-12-09 | S4_20EMA_Momentum_Pullback | **BLSE.NS** | 160.18 | 160.18 | 150.57 | 189.01 | -0 (-0.0%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **ARVIND.NS** | 529.65 | 529.65 | 499.95 | 618.75 | +0 (+0.0%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **CHALET.NS** | 885.25 | 885.25 | 855.9 | 973.29 | +0 (+0.0%) |
 | 2026-12-09 | S4_20EMA_Momentum_Pullback | **DEEDEV.NS** | 547.75 | 547.75 | 514.88 | 646.35 | +0 (+0.0%) |
-| 2026-12-09 | S4_20EMA_Momentum_Pullback | **GALAPREC.NS** | 1214.7 | 1214.7 | 1143.55 | 1428.15 | +0 (+0.0%) |
+| 2026-12-09 | S4_20EMA_Momentum_Pullback | **GALAPREC.NS** | 1214.7 | 1214.7 | 1143.55 | 1428.15 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
