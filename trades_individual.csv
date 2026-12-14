@@ -632,5 +632,5 @@ trade_id,strategy,stock,status,buy_date,buy_price,qty,stop_loss,target,sell_date
 631,S4_20EMA_Momentum_Pullback,RAMCOIND.NS,OPEN,2026-12-14,319.15,62,309.23,348.92,,,,319.55,24.8,0.13,TechPure
 632,S4_20EMA_Momentum_Pullback,GCSL.NS,OPEN,2026-12-14,901.7,22,847.6,1064.01,,,,901.35,-7.7,-0.04,TechPure
 633,S4_20EMA_Momentum_Pullback,BAJAJ-AUTO.NS,OPEN,2026-12-14,10599.0,1,10115.82,12048.54,,,,10633.0,34.0,0.32,TechPure
-634,S3_Channel_Support_Swing,LOKESHMACH.NS,OPEN,2026-12-14,333.4,59,313.55,385.8,,,,333.4,0.0,0.0,TechPure
-635,S3_Channel_Support_Swing,TFCILTD.NS,OPEN,2026-12-14,166.2,120,148.72,175.18,,,,166.2,0.0,0.0,TechPure
+634,S3_Channel_Support_Swing,LOKESHMACH.NS,OPEN,2026-12-14,333.4,59,313.55,385.8,,,,333.4,-0.0,-0.0,TechPure
+635,S3_Channel_Support_Swing,TFCILTD.NS,OPEN,2026-12-14,166.2,120,148.72,175.18,,,,166.2,-0.0,-0.0,TechPure

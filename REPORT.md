@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-14 17:04 IST | **Stocks Scanned:** 2074 NSE Equities
+**Last Updated (IST):** 2026-12-14 17:34 IST | **Stocks Scanned:** 2074 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.6%)`
-**Today's Signal Funnel:** Raw Signals (S1: 10 | S2: 4 | S3: 13 | S4: 19) -> Master Clean: 13 -> Fundamental Passed: 2 -> Master Bought: 2
+**Today's Signal Funnel:** Raw Signals (S1: 10 | S2: 4 | S3: 13 | S4: 19) -> Master Clean: 11 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -175,7 +175,7 @@
 | 2026-12-14 | S3_Channel_Support_Swing | **FEDERALBNK.NS** | MC:86333Cr,PE:17,Inst:60% | 349.35 | 350.35 | 333.15 | 374.27 | +143 (+0.3%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | MC:2774Cr,DE:0.19 | 319.15 | 319.55 | 309.23 | 348.92 | +62 (+0.1%) |
 | 2026-12-14 | S3_Channel_Support_Swing | **SHAREINDIA.NS** | MC:3856Cr,DE:0.34 | 172.75 | 172.75 | 162.78 | 185.13 | +0 (+0.0%) |
-| 2026-12-14 | S3_Channel_Support_Swing | **TFCILTD.NS** | MC:7694Cr | 166.2 | 166.2 | 148.72 | 175.18 | +0 (+0.0%) |
+| 2026-12-14 | S3_Channel_Support_Swing | **TFCILTD.NS** | MC:7694Cr | 166.2 | 166.2 | 148.72 | 175.18 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -579,8 +579,8 @@
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **RAMCOIND.NS** | 319.15 | 319.55 | 309.23 | 348.92 | +25 (+0.1%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **GCSL.NS** | 901.7 | 901.35 | 847.6 | 1064.01 | -8 (-0.0%) |
 | 2026-12-14 | S4_20EMA_Momentum_Pullback | **BAJAJ-AUTO.NS** | 10599.0 | 10633.0 | 10115.82 | 12048.54 | +34 (+0.3%) |
-| 2026-12-14 | S3_Channel_Support_Swing | **LOKESHMACH.NS** | 333.4 | 333.4 | 313.55 | 385.8 | +0 (+0.0%) |
-| 2026-12-14 | S3_Channel_Support_Swing | **TFCILTD.NS** | 166.2 | 166.2 | 148.72 | 175.18 | +0 (+0.0%) |
+| 2026-12-14 | S3_Channel_Support_Swing | **LOKESHMACH.NS** | 333.4 | 333.4 | 313.55 | 385.8 | -0 (-0.0%) |
+| 2026-12-14 | S3_Channel_Support_Swing | **TFCILTD.NS** | 166.2 | 166.2 | 148.72 | 175.18 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
