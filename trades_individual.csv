@@ -654,7 +654,7 @@ trade_id,strategy,stock,status,buy_date,buy_price,qty,stop_loss,target,sell_date
 653,S4_20EMA_Momentum_Pullback,PGEL.NS,OPEN,2026-12-15,570.05,35,541.58,655.46,,,,570.0,-1.75,-0.01,TechPure
 654,S4_20EMA_Momentum_Pullback,LT.NS,OPEN,2026-12-15,4241.5,4,4120.08,4605.75,,,,4261.0,78.0,0.46,TechPure
 655,S1_Master_Breakout_VCP,LT.NS,OPEN,2026-12-15,4261.0,4,4116.6,4549.79,,,,4261.0,0.0,0.0,TechPure
-656,S1_Master_Breakout_VCP,SUNPHARMA.NS,OPEN,2026-12-15,2042.6,9,1953.7,2220.41,,,,2042.6,0.0,0.0,TechPure
+656,S1_Master_Breakout_VCP,SUNPHARMA.NS,OPEN,2026-12-15,2042.6,9,1953.7,2220.41,,,,2042.6,-0.0,-0.0,TechPure
 657,S2_MACD_200EMA_Bounce,GOODLUCK.NS,OPEN,2026-12-15,515.2,38,473.98,577.02,,,,515.2,0.0,0.0,TechPure
 658,S3_Channel_Support_Swing,MMP.NS,OPEN,2026-12-15,427.5,46,401.85,482.92,,,,427.5,0.0,0.0,TechPure
 659,S3_Channel_Support_Swing,UNIONBANK.NS,OPEN,2026-12-15,205.6,97,196.06,217.52,,,,205.6,0.0,0.0,TechPure

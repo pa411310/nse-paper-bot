@@ -1,5 +1,5 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-15 16:44 IST | **Stocks Scanned:** 2072 NSE Equities
+**Last Updated (IST):** 2026-12-15 17:22 IST | **Stocks Scanned:** 2072 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 1.5%)`
 **Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 13 | S4: 16) -> Master Clean: 16 -> Fundamental Passed: 0 -> Master Bought: 0
 
@@ -563,7 +563,7 @@
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **PGEL.NS** | 570.05 | 570.0 | 541.58 | 655.46 | -2 (-0.0%) |
 | 2026-12-15 | S4_20EMA_Momentum_Pullback | **LT.NS** | 4241.5 | 4261.0 | 4120.08 | 4605.75 | +78 (+0.5%) |
 | 2026-12-15 | S1_Master_Breakout_VCP | **LT.NS** | 4261.0 | 4261.0 | 4116.6 | 4549.79 | +0 (+0.0%) |
-| 2026-12-15 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | 2042.6 | 2042.6 | 1953.7 | 2220.41 | +0 (+0.0%) |
+| 2026-12-15 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | 2042.6 | 2042.6 | 1953.7 | 2220.41 | -0 (-0.0%) |
 | 2026-12-15 | S2_MACD_200EMA_Bounce | **GOODLUCK.NS** | 515.2 | 515.2 | 473.98 | 577.02 | +0 (+0.0%) |
 | 2026-12-15 | S3_Channel_Support_Swing | **MMP.NS** | 427.5 | 427.5 | 401.85 | 482.92 | +0 (+0.0%) |
 | 2026-12-15 | S3_Channel_Support_Swing | **UNIONBANK.NS** | 205.6 | 205.6 | 196.06 | 217.52 | +0 (+0.0%) |
