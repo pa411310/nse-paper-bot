@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-16 15:57 IST | **Stocks Scanned:** 2070 NSE Equities
+**Last Updated (IST):** 2026-12-16 16:30 IST | **Stocks Scanned:** 2070 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
-**Today's Signal Funnel:** Raw Signals (S1: 3 | S2: 2 | S3: 20 | S4: 17) -> Master Clean: 12 -> Fundamental Passed: 2 -> Master Bought: 2
+**Today's Signal Funnel:** Raw Signals (S1: 3 | S2: 2 | S3: 20 | S4: 17) -> Master Clean: 10 -> Fundamental Passed: 6 -> Master Bought: 6
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -18,7 +18,7 @@
 ## MODE 2: Master Smart Bot (Unlimited Slots + Strict Fundamentals + No Duplicates)
 | Portfolio | Total | Open | Closed | Wins | Losses | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Net ROI % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT** | 329 | 152 | 177 | 49 | 128 | 27.7% | 16,216,897 | -14,697 | +66,139 | **+0.32%** |
+| **MASTER SMART BOT** | 335 | 158 | 177 | 49 | 128 | 27.7% | 16,488,561 | -14,697 | +66,139 | **+0.31%** |
 
 ### Mode 2 Active Positions (Master Bot)
 
@@ -174,8 +174,14 @@
 | 2026-12-16 | S3_Channel_Support_Swing | **TEXINFRA.NS** | MC:1531Cr | 120.15 | 120.77 | 112.71 | 127.51 | +258 (+0.5%) |
 | 2026-12-16 | S3_Channel_Support_Swing | **PNBHOUSING.NS** | MC:29236Cr | 1120.3 | 1129.8 | 1078.0 | 1214.04 | +418 (+0.8%) |
 | 2026-12-16 | S3_Channel_Support_Swing | **SMARTWORKS.NS** | MC:5592Cr | 489.0 | 491.55 | 471.77 | 525.89 | +260 (+0.5%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | MC:155665Cr,DE:0.22,Inst:23% | 447.05 | 447.05 | 427.93 | 504.42 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | MC:155665Cr,DE:0.22,Inst:23% | 447.05 | 447.05 | 427.93 | 504.42 | -0 (-0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **PVRINOX.NS** | MC:16571Cr,PE:39,Inst:43% | 1721.9 | 1721.9 | 1648.35 | 1942.55 | +0 (+0.0%) |
+| 2026-12-16 | S1_Master_Breakout_VCP | **SUNPHARMA.NS** | MC:500093Cr | 2084.3 | 2084.3 | 1992.75 | 2267.41 | +0 (+0.0%) |
+| 2026-12-16 | S3_Channel_Support_Swing | **HINDOILEXP.NS** | MC:2856Cr | 216.0 | 216.0 | 197.0 | 240.37 | +0 (+0.0%) |
+| 2026-12-16 | S3_Channel_Support_Swing | **WESTLIFE.NS** | MC:9722Cr | 626.4 | 626.4 | 590.01 | 716.36 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **SHOPERSTOP.NS** | MC:4387Cr | 398.1 | 398.1 | 388.08 | 428.16 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **PTCIL.NS** | MC:40054Cr | 25265.0 | 25265.0 | 23962.95 | 29171.15 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **ASTRAMICRO.NS** | MC:17077Cr | 1761.3 | 1761.3 | 1704.88 | 1930.56 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -564,9 +570,9 @@
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **EMKAY.NS** | 265.0 | 265.0 | 249.1 | 312.7 | +0 (+0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **HARSHA.NS** | 438.1 | 438.1 | 418.77 | 496.09 | +0 (+0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | 470.2 | 470.2 | 441.99 | 554.84 | +0 (+0.0%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | 447.05 | 447.05 | 427.93 | 504.42 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **BHEL.NS** | 447.05 | 447.05 | 427.93 | 504.42 | -0 (-0.0%) |
 | 2026-12-16 | S4_20EMA_Momentum_Pullback | **PVRINOX.NS** | 1721.9 | 1721.9 | 1648.35 | 1942.55 | +0 (+0.0%) |
-| 2026-12-16 | S4_20EMA_Momentum_Pullback | **OMAXAUTO.NS** | 212.34 | 212.34 | 202.01 | 243.33 | +0 (+0.0%) |
+| 2026-12-16 | S4_20EMA_Momentum_Pullback | **OMAXAUTO.NS** | 212.34 | 212.34 | 202.01 | 243.33 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 

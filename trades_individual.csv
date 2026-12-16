@@ -688,6 +688,6 @@ trade_id,strategy,stock,status,buy_date,buy_price,qty,stop_loss,target,sell_date
 687,S4_20EMA_Momentum_Pullback,EMKAY.NS,OPEN,2026-12-16,265.0,75,249.1,312.7,,,,265.0,0.0,0.0,TechPure
 688,S4_20EMA_Momentum_Pullback,HARSHA.NS,OPEN,2026-12-16,438.1,45,418.77,496.09,,,,438.1,0.0,0.0,TechPure
 689,S4_20EMA_Momentum_Pullback,SSWL.NS,OPEN,2026-12-16,470.2,42,441.99,554.84,,,,470.2,0.0,0.0,TechPure
-690,S4_20EMA_Momentum_Pullback,BHEL.NS,OPEN,2026-12-16,447.05,44,427.93,504.42,,,,447.05,0.0,0.0,TechPure
+690,S4_20EMA_Momentum_Pullback,BHEL.NS,OPEN,2026-12-16,447.05,44,427.93,504.42,,,,447.05,-0.0,-0.0,TechPure
 691,S4_20EMA_Momentum_Pullback,PVRINOX.NS,OPEN,2026-12-16,1721.9,11,1648.35,1942.55,,,,1721.9,0.0,0.0,TechPure
-692,S4_20EMA_Momentum_Pullback,OMAXAUTO.NS,OPEN,2026-12-16,212.34,94,202.01,243.33,,,,212.34,0.0,0.0,TechPure
+692,S4_20EMA_Momentum_Pullback,OMAXAUTO.NS,OPEN,2026-12-16,212.34,94,202.01,243.33,,,,212.34,-0.0,-0.0,TechPure
