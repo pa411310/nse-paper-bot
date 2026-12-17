@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-17 15:52 IST | **Stocks Scanned:** 2069 NSE Equities
+**Last Updated (IST):** 2026-12-17 16:25 IST | **Stocks Scanned:** 2069 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.6%)`
-**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 1 | S3: 47 | S4: 17) -> Master Clean: 20 -> Fundamental Passed: 2 -> Master Bought: 2
+**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 1 | S3: 47 | S4: 17) -> Master Clean: 18 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -592,14 +592,14 @@
 | 2026-12-17 | S1_Master_Breakout_VCP | **ATHERENERG.NS** | 2175.0 | 2175.0 | 2031.84 | 2461.32 | +0 (+0.0%) |
 | 2026-12-17 | S2_MACD_200EMA_Bounce | **SHREEPUSHK.NS** | 470.0 | 470.0 | 438.94 | 516.59 | +0 (+0.0%) |
 | 2026-12-17 | S3_Channel_Support_Swing | **IOLCP.NS** | 163.74 | 163.74 | 154.89 | 192.26 | +0 (+0.0%) |
-| 2026-12-17 | S3_Channel_Support_Swing | **JSWCEMENT.NS** | 123.32 | 123.32 | 117.6 | 139.67 | +0 (+0.0%) |
+| 2026-12-17 | S3_Channel_Support_Swing | **JSWCEMENT.NS** | 123.32 | 123.32 | 117.6 | 139.67 | -0 (-0.0%) |
 | 2026-12-17 | S3_Channel_Support_Swing | **PAYTM.NS** | 1660.8 | 1660.8 | 1592.5 | 1831.1 | +0 (+0.0%) |
 | 2026-12-17 | S3_Channel_Support_Swing | **DEEPAKFERT.NS** | 1407.5 | 1407.5 | 1340.74 | 1532.92 | +0 (+0.0%) |
 | 2026-12-17 | S3_Channel_Support_Swing | **PGEL.NS** | 561.5 | 561.5 | 528.51 | 594.54 | +0 (+0.0%) |
-| 2026-12-17 | S4_20EMA_Momentum_Pullback | **ORCHPHARMA.NS** | 1115.95 | 1115.95 | 1048.99 | 1316.82 | +0 (+0.0%) |
-| 2026-12-17 | S4_20EMA_Momentum_Pullback | **GRAPHITE.NS** | 802.1 | 802.1 | 770.62 | 896.55 | +0 (+0.0%) |
+| 2026-12-17 | S4_20EMA_Momentum_Pullback | **ORCHPHARMA.NS** | 1115.95 | 1115.95 | 1048.99 | 1316.82 | -0 (-0.0%) |
+| 2026-12-17 | S4_20EMA_Momentum_Pullback | **GRAPHITE.NS** | 802.1 | 802.1 | 770.62 | 896.55 | -0 (-0.0%) |
 | 2026-12-17 | S4_20EMA_Momentum_Pullback | **IPCALAB.NS** | 1883.9 | 1883.9 | 1782.0 | 2189.6 | +0 (+0.0%) |
-| 2026-12-17 | S4_20EMA_Momentum_Pullback | **MANKIND.NS** | 2810.7 | 2810.7 | 2742.8 | 3014.41 | +0 (+0.0%) |
+| 2026-12-17 | S4_20EMA_Momentum_Pullback | **MANKIND.NS** | 2810.7 | 2810.7 | 2742.8 | 3014.41 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
