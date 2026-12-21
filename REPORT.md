@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-21 15:58 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-21 16:31 IST | **Stocks Scanned:** 2075 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.2%)`
-**Today's Signal Funnel:** Raw Signals (S1: 8 | S2: 0 | S3: 18 | S4: 17) -> Master Clean: 16 -> Fundamental Passed: 4 -> Master Bought: 4
+**Today's Signal Funnel:** Raw Signals (S1: 8 | S2: 0 | S3: 18 | S4: 17) -> Master Clean: 12 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -185,7 +185,7 @@
 | 2026-12-21 | CONFLUENCE:S1+S4 | **METROPOLIS.NS** | MC:13571Cr,DE:0.16,Inst:43% | 653.35 | 662.8 | 614.15 | 770.95 | +718 (+1.4%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **ENGINERSIN.NS** | MC:17752Cr,PE:20,ROE:30%,DE:0.47,Inst:21% | 316.45 | 325.65 | 300.02 | 365.74 | +1454 (+2.9%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **LUMAXTECH.NS** | MC:16947Cr,ROE:28%,DE:0.67,Inst:21% | 2486.5 | 2486.5 | 2337.31 | 2934.07 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **HDFCAMC.NS** | MC:117161Cr,PE:39,ROE:36%,Inst:25% | 2729.4 | 2729.4 | 2649.64 | 2968.69 | +0 (+0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **HDFCAMC.NS** | MC:117161Cr,PE:39,ROE:36%,Inst:25% | 2729.4 | 2729.4 | 2649.64 | 2968.69 | -0 (-0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **JSWCEMENT.NS** | MC:16716Cr,PE:22,DE:0.71,Inst:19% | 123.58 | 123.58 | 117.6 | 139.67 | +0 (+0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **YASHO.NS** | MC:4169Cr,ROE:18% | 3458.0 | 3458.0 | 3283.0 | 3718.34 | +0 (+0.0%) |
 
@@ -586,16 +586,16 @@
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **BOROLTD.NS** | 335.8 | 337.75 | 315.65 | 396.24 | +115 (+0.6%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **ACUTAAS.NS** | 4379.5 | 4356.1 | 4116.73 | 5167.81 | -94 (-0.5%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **ENGINERSIN.NS** | 316.45 | 325.65 | 300.02 | 365.74 | +580 (+2.9%) |
-| 2026-12-21 | S1_Master_Breakout_VCP | **ENGINERSIN.NS** | 325.65 | 325.65 | 299.96 | 377.03 | +0 (+0.0%) |
-| 2026-12-21 | S1_Master_Breakout_VCP | **ANURAS.NS** | 1440.7 | 1440.7 | 1387.52 | 1547.06 | +0 (+0.0%) |
+| 2026-12-21 | S1_Master_Breakout_VCP | **ENGINERSIN.NS** | 325.65 | 325.65 | 299.96 | 377.03 | -0 (-0.0%) |
+| 2026-12-21 | S1_Master_Breakout_VCP | **ANURAS.NS** | 1440.7 | 1440.7 | 1387.52 | 1547.06 | -0 (-0.0%) |
 | 2026-12-21 | S1_Master_Breakout_VCP | **VENUSPIPES.NS** | 1815.3 | 1815.3 | 1689.29 | 2067.32 | +0 (+0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **ALGOQUANT.NS** | 70.87 | 70.87 | 66.39 | 84.09 | +0 (+0.0%) |
-| 2026-12-21 | S3_Channel_Support_Swing | **KALAMANDIR.NS** | 96.92 | 96.92 | 84.67 | 103.95 | +0 (+0.0%) |
+| 2026-12-21 | S3_Channel_Support_Swing | **KALAMANDIR.NS** | 96.92 | 96.92 | 84.67 | 103.95 | -0 (-0.0%) |
 | 2026-12-21 | S3_Channel_Support_Swing | **YASHO.NS** | 3458.0 | 3458.0 | 3283.0 | 3718.34 | +0 (+0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **AEQUS.NS** | 237.97 | 237.97 | 227.7 | 268.78 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SHANTIGEAR.NS** | 559.3 | 559.3 | 525.74 | 659.97 | +0 (+0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **SHANTIGEAR.NS** | 559.3 | 559.3 | 525.74 | 659.97 | -0 (-0.0%) |
 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **LUMAXTECH.NS** | 2486.5 | 2486.5 | 2337.31 | 2934.07 | +0 (+0.0%) |
-| 2026-12-21 | S4_20EMA_Momentum_Pullback | **HDFCAMC.NS** | 2729.4 | 2729.4 | 2649.64 | 2968.69 | +0 (+0.0%) |
+| 2026-12-21 | S4_20EMA_Momentum_Pullback | **HDFCAMC.NS** | 2729.4 | 2729.4 | 2649.64 | 2968.69 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
