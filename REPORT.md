@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-23 20:31 IST | **Stocks Scanned:** 2076 NSE Equities
+**Last Updated (IST):** 2026-12-23 22:22 IST | **Stocks Scanned:** 2076 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.0%)`
-**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 44 | S4: 13) -> Master Clean: 17 -> Fundamental Passed: 0 -> Master Bought: 0
+**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 44 | S4: 13) -> Master Clean: 17 -> Fundamental Passed: 15 -> Master Bought: 15
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -18,7 +18,7 @@
 ## MODE 2: Master Smart Bot (Unlimited Slots + Strict Fundamentals + No Duplicates)
 | Portfolio | Total | Open | Closed | Wins | Losses | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Net ROI % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT** | 422 | 144 | 278 | 72 | 206 | 25.9% | 20,781,111 | -91,976 | +67,716 | **-0.12%** |
+| **MASTER SMART BOT** | 437 | 159 | 278 | 72 | 206 | 25.9% | 21,495,836 | -91,976 | +67,716 | **-0.11%** |
 
 ### Mode 2 Active Positions (Master Bot)
 
@@ -168,6 +168,21 @@
 | 2026-12-23 | S3_Channel_Support_Swing | **UNIONBANK.NS** | MC:150198Cr,ROE:16%,Inst:16% | 196.76 | 196.76 | 186.4 | 216.56 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **WELSPUNLIV.NS** | MC:25668Cr,DE:0.47,Inst:18% | 272.65 | 272.65 | 252.99 | 299.82 | -0 (-0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **EIMCOELECO.NS** | MC:1652Cr,PE:39 | 2864.6 | 2864.6 | 2717.25 | 3306.64 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **NEOGEN.NS** | MC:7598Cr | 2529.3 | 2529.3 | 2418.64 | 3069.0 | +0 (+0.0%) |
+| 2026-12-23 | S1_Master_Breakout_VCP | **ACUTAAS.NS** | MC:37046Cr | 4525.0 | 4525.0 | 4242.56 | 5089.89 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **WESTLIFE.NS** | MC:8744Cr | 563.4 | 563.4 | 533.32 | 650.38 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **TI.NS** | MC:13152Cr | 530.25 | 530.25 | 507.25 | 604.1 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **PRESTIGE.NS** | MC:72250Cr | 1677.4 | 1677.4 | 1578.98 | 1872.98 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **NPST.NS** | MC:3554Cr | 1703.5 | 1703.5 | 1607.2 | 1898.82 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **VARROC.NS** | MC:11823Cr | 773.8 | 773.8 | 741.52 | 875.26 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BLUESTONE.NS** | MC:11696Cr | 764.35 | 764.35 | 719.19 | 899.84 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | MC:54394Cr | 4434.0 | 4434.0 | 4167.96 | 5232.12 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **ITDC.NS** | MC:5408Cr | 630.6 | 630.6 | 602.41 | 692.85 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **ANURAS.NS** | MC:15533Cr | 1364.4 | 1364.4 | 1269.2 | 1436.98 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **MAXESTATES.NS** | MC:9577Cr | 585.45 | 585.45 | 559.78 | 627.16 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **TVSMOTOR.NS** | MC:203515Cr | 4282.5 | 4282.5 | 4117.67 | 4568.85 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **INDIGO.NS** | MC:209283Cr | 5412.5 | 5412.5 | 5215.56 | 5763.78 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **ABBOTINDIA.NS** | MC:57213Cr | 26925.0 | 26925.0 | 25827.9 | 28333.8 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
