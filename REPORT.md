@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-23 17:31 IST | **Stocks Scanned:** 2076 NSE Equities
+**Last Updated (IST):** 2026-12-23 20:31 IST | **Stocks Scanned:** 2076 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: 0.0%)`
-**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 44 | S4: 13) -> Master Clean: 28 -> Fundamental Passed: 11 -> Master Bought: 11
+**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 44 | S4: 13) -> Master Clean: 17 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -157,16 +157,16 @@
 | 2026-12-22 | S3_Channel_Support_Swing | **PHOENIXLTD.NS** | MC:79660Cr,DE:0.54,Inst:37% | 2227.0 | 2300.0 | 2122.09 | 2539.05 | +1606 (+3.3%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **INDIANB.NS** | MC:118903Cr,ROE:16%,Inst:18% | 882.75 | 875.0 | 845.25 | 951.54 | -434 (-0.9%) |
 | 2026-12-22 | S3_Channel_Support_Swing | **WINDLAS.NS** | MC:1898Cr,PE:29,DE:0.09 | 919.8 | 922.75 | 857.5 | 992.28 | +159 (+0.3%) |
-| 2026-12-23 | CONFLUENCE:S2+S3 | **INNOVACAP.NS** | MC:5505Cr,PE:33,ROE:15%,DE:0.30,Inst:20% | 962.1 | 962.1 | 947.71 | 1014.65 | +0 (+0.0%) |
+| 2026-12-23 | CONFLUENCE:S2+S3 | **INNOVACAP.NS** | MC:5505Cr,PE:33,ROE:15%,DE:0.30,Inst:20% | 962.1 | 962.1 | 947.71 | 1014.65 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **ADANIPORTS.NS** | MC:420219Cr,PE:30,ROE:16%,DE:0.63,Inst:24% | 1823.9 | 1823.9 | 1760.77 | 1925.85 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **MAHABANK.NS** | MC:69147Cr,ROE:23%,Inst:17% | 89.9 | 89.9 | 82.62 | 106.48 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **HAPPYFORGE.NS** | MC:17159Cr,ROE:17%,DE:0.24,Inst:16% | 1817.3 | 1817.3 | 1704.71 | 1961.49 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **BALRAMCHIN.NS** | MC:13593Cr,PE:32,DE:0.33,Inst:34% | 642.3 | 642.3 | 606.91 | 727.65 | +0 (+0.0%) |
-| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BECTORFOOD.NS** | MC:7163Cr,DE:0.15,Inst:33% | 233.34 | 233.34 | 219.34 | 275.34 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **OBEROIRLTY.NS** | MC:65615Cr,PE:25,DE:0.14,Inst:24% | 1804.6 | 1804.6 | 1710.1 | 1982.28 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **BALRAMCHIN.NS** | MC:13593Cr,PE:32,DE:0.33,Inst:34% | 642.3 | 642.3 | 606.91 | 727.65 | -0 (-0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BECTORFOOD.NS** | MC:7163Cr,DE:0.15,Inst:33% | 233.34 | 233.34 | 219.34 | 275.34 | -0 (-0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **OBEROIRLTY.NS** | MC:65615Cr,PE:25,DE:0.14,Inst:24% | 1804.6 | 1804.6 | 1710.1 | 1982.28 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **DRREDDY.NS** | MC:112131Cr,PE:40,DE:0.19,Inst:55% | 1345.0 | 1345.0 | 1268.51 | 1437.78 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **UNIONBANK.NS** | MC:150198Cr,ROE:16%,Inst:16% | 196.76 | 196.76 | 186.4 | 216.56 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **WELSPUNLIV.NS** | MC:25668Cr,DE:0.47,Inst:18% | 272.65 | 272.65 | 252.99 | 299.82 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **UNIONBANK.NS** | MC:150198Cr,ROE:16%,Inst:16% | 196.76 | 196.76 | 186.4 | 216.56 | -0 (-0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **WELSPUNLIV.NS** | MC:25668Cr,DE:0.47,Inst:18% | 272.65 | 272.65 | 252.99 | 299.82 | -0 (-0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **EIMCOELECO.NS** | MC:1652Cr,PE:39 | 2864.6 | 2864.6 | 2717.25 | 3306.64 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
@@ -518,37 +518,37 @@
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **WABAG.NS** | 1891.2 | 1886.3 | 1818.63 | 2108.91 | -49 (-0.3%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **KMEW.NS** | 728.45 | 749.85 | 701.17 | 810.3 | +578 (+2.9%) |
 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **TEXINFRA.NS** | 129.56 | 130.49 | 122.76 | 149.96 | +143 (+0.7%) |
-| 2026-12-23 | S1_Master_Breakout_VCP | **CHALET.NS** | 938.3 | 938.3 | 889.43 | 1036.03 | +0 (+0.0%) |
+| 2026-12-23 | S1_Master_Breakout_VCP | **CHALET.NS** | 938.3 | 938.3 | 889.43 | 1036.03 | -0 (-0.0%) |
 | 2026-12-23 | S1_Master_Breakout_VCP | **LUMAXTECH.NS** | 2580.5 | 2580.5 | 2376.96 | 2987.58 | +0 (+0.0%) |
-| 2026-12-23 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | 962.1 | 962.1 | 947.71 | 983.69 | +0 (+0.0%) |
+| 2026-12-23 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | 962.1 | 962.1 | 947.71 | 983.69 | -0 (-0.0%) |
 | 2026-12-23 | S2_MACD_200EMA_Bounce | **FOSECOIND.NS** | 6060.0 | 6060.0 | 5579.51 | 6780.73 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **MAHABANK.NS** | 89.9 | 89.9 | 82.62 | 106.48 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **NEOGEN.NS** | 2529.3 | 2529.3 | 2418.64 | 3069.0 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **SALSTEEL.NS** | 86.45 | 86.45 | 81.54 | 102.47 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **SHREEPUSHK.NS** | 454.3 | 454.3 | 433.21 | 534.6 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **SALSTEEL.NS** | 86.45 | 86.45 | 81.54 | 102.47 | -0 (-0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **SHREEPUSHK.NS** | 454.3 | 454.3 | 433.21 | 534.6 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **WESTLIFE.NS** | 563.4 | 563.4 | 533.32 | 650.38 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **BALRAMCHIN.NS** | 642.3 | 642.3 | 606.91 | 727.65 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **WELSPUNLIV.NS** | 272.65 | 272.65 | 252.99 | 299.82 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **BALRAMCHIN.NS** | 642.3 | 642.3 | 606.91 | 727.65 | -0 (-0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **WELSPUNLIV.NS** | 272.65 | 272.65 | 252.99 | 299.82 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **ENTERO.NS** | 1721.3 | 1721.3 | 1613.18 | 1905.65 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **MANORAMA.NS** | 1709.4 | 1709.4 | 1643.75 | 1921.39 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **UNIONBANK.NS** | 196.76 | 196.76 | 186.4 | 216.56 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **OBEROIRLTY.NS** | 1804.6 | 1804.6 | 1710.1 | 1982.28 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **UNIONBANK.NS** | 196.76 | 196.76 | 186.4 | 216.56 | -0 (-0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **OBEROIRLTY.NS** | 1804.6 | 1804.6 | 1710.1 | 1982.28 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **BAJAJHLDNG.NS** | 11548.0 | 11548.0 | 11090.66 | 12770.01 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **FEDERALBNK.NS** | 341.5 | 341.5 | 325.21 | 374.27 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **HAPPYFORGE.NS** | 1817.3 | 1817.3 | 1704.71 | 1961.49 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **PNBHOUSING.NS** | 1089.9 | 1089.9 | 1034.98 | 1186.02 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **INNOVACAP.NS** | 962.1 | 962.1 | 886.9 | 1014.65 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **INNOVACAP.NS** | 962.1 | 962.1 | 886.9 | 1014.65 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **PAISALO.NS** | 70.76 | 70.76 | 67.24 | 76.68 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **PNB.NS** | 142.62 | 142.62 | 135.09 | 153.4 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **PNB.NS** | 142.62 | 142.62 | 135.09 | 153.4 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **DRREDDY.NS** | 1345.0 | 1345.0 | 1268.51 | 1437.78 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **ANURAS.NS** | 1364.4 | 1364.4 | 1269.2 | 1436.98 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **MAXESTATES.NS** | 585.45 | 585.45 | 559.78 | 627.16 | +0 (+0.0%) |
-| 2026-12-23 | S3_Channel_Support_Swing | **GAIL.NS** | 182.7 | 182.7 | 175.51 | 195.58 | +0 (+0.0%) |
+| 2026-12-23 | S3_Channel_Support_Swing | **GAIL.NS** | 182.7 | 182.7 | 175.51 | 195.58 | -0 (-0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **INDIGO.NS** | 5412.5 | 5412.5 | 5215.56 | 5763.78 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **GANDHAR.NS** | 240.13 | 240.13 | 230.5 | 253.43 | +0 (+0.0%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **ADANIPORTS.NS** | 1823.9 | 1823.9 | 1760.77 | 1925.85 | +0 (+0.0%) |
-| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BECTORFOOD.NS** | 233.34 | 233.34 | 219.34 | 275.34 | +0 (+0.0%) |
-| 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | 623.8 | 623.8 | 586.37 | 736.08 | +0 (+0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **BECTORFOOD.NS** | 233.34 | 233.34 | 219.34 | 275.34 | -0 (-0.0%) |
+| 2026-12-23 | S4_20EMA_Momentum_Pullback | **ASKAUTOLTD.NS** | 623.8 | 623.8 | 586.37 | 736.08 | -0 (-0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **PHOENIXLTD.NS** | 2300.0 | 2300.0 | 2192.36 | 2622.93 | +0 (+0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **TIPSMUSIC.NS** | 774.4 | 774.4 | 742.5 | 870.1 | +0 (+0.0%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **EIMCOELECO.NS** | 2864.6 | 2864.6 | 2717.25 | 3306.64 | +0 (+0.0%) |
