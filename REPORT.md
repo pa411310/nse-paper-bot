@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-24 17:40 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-24 20:28 IST | **Stocks Scanned:** 2075 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.9%)`
-**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 11 -> Fundamental Passed: 4 -> Master Bought: 4
+**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 7 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -176,7 +176,7 @@
 | 2026-12-23 | S3_Channel_Support_Swing | **ABBOTINDIA.NS** | MC:57213Cr | 26925.0 | 26900.0 | 25827.9 | 28333.8 | -25 (-0.1%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **VENUSPIPES.NS** | MC:4148Cr,PE:36,ROE:16%,DE:0.53,Inst:20% | 1808.0 | 1808.0 | 1732.5 | 2034.5 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | MC:7483Cr,PE:26,ROE:16%,DE:0.46 | 475.85 | 475.85 | 447.3 | 561.5 | +0 (+0.0%) |
-| 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | MC:4577Cr,PE:23,DE:0.26 | 102.96 | 102.96 | 96.32 | 121.8 | +0 (+0.0%) |
+| 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | MC:4577Cr,PE:23,DE:0.26 | 102.96 | 102.96 | 96.32 | 121.8 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | MC:7006Cr,DE:0.13,Inst:38% | 694.4 | 694.4 | 675.18 | 752.06 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
@@ -544,15 +544,15 @@
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | 4434.0 | 4393.8 | 4167.96 | 5232.12 | -161 (-0.9%) |
 | 2026-12-24 | S2_MACD_200EMA_Bounce | **RML.NS** | 1139.9 | 1139.9 | 1076.66 | 1234.76 | +0 (+0.0%) |
 | 2026-12-24 | S2_MACD_200EMA_Bounce | **NAZARA.NS** | 377.5 | 377.5 | 347.3 | 422.8 | +0 (+0.0%) |
-| 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | 102.96 | 102.96 | 96.32 | 121.8 | +0 (+0.0%) |
+| 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | 102.96 | 102.96 | 96.32 | 121.8 | -0 (-0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **RML.NS** | 1139.9 | 1139.9 | 1038.02 | 1203.74 | +0 (+0.0%) |
-| 2026-12-24 | S3_Channel_Support_Swing | **ACMESOLAR.NS** | 404.9 | 404.9 | 374.95 | 432.23 | +0 (+0.0%) |
+| 2026-12-24 | S3_Channel_Support_Swing | **ACMESOLAR.NS** | 404.9 | 404.9 | 374.95 | 432.23 | -0 (-0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **NAZARA.NS** | 377.5 | 377.5 | 353.78 | 404.71 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **GLAXO.NS** | 2749.3 | 2749.3 | 2648.55 | 2989.8 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **STYLAMIND.NS** | 3223.1 | 3223.1 | 3082.1 | 3389.66 | +0 (+0.0%) |
-| 2026-12-24 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | 1941.2 | 1941.2 | 1872.78 | 2052.47 | +0 (+0.0%) |
+| 2026-12-24 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | 1941.2 | 1941.2 | 1872.78 | 2052.47 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **TPLPLASTEH.NS** | 83.76 | 83.76 | 78.73 | 98.84 | +0 (+0.0%) |
-| 2026-12-24 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 71.1 | 89.26 | +0 (+0.0%) |
+| 2026-12-24 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 71.1 | 89.26 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | 694.4 | 694.4 | 675.18 | 752.06 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **LICHSGFIN.NS** | 572.0 | 572.0 | 537.68 | 674.96 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **VENUSPIPES.NS** | 1808.0 | 1808.0 | 1732.5 | 2034.5 | +0 (+0.0%) |
