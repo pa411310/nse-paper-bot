@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-25 17:28 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-25 20:28 IST | **Stocks Scanned:** 2075 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.9%)`
-**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 8 -> Fundamental Passed: 1 -> Master Bought: 1
+**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 7 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -175,7 +175,7 @@
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **VENUSPIPES.NS** | MC:4148Cr,PE:36,ROE:16%,DE:0.53,Inst:20% | 1808.0 | 1808.0 | 1732.5 | 2034.5 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | MC:4577Cr,PE:23,DE:0.26 | 102.96 | 102.96 | 96.32 | 121.8 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | MC:7006Cr,DE:0.13,Inst:38% | 694.4 | 694.4 | 675.18 | 752.06 | +0 (+0.0%) |
-| 2026-12-25 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | MC:32458Cr,ROE:23%,DE:0.08,Inst:35% | 1941.2 | 1941.2 | 1872.78 | 2052.47 | +0 (+0.0%) |
+| 2026-12-25 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | MC:32458Cr,ROE:23%,DE:0.08,Inst:35% | 1941.2 | 1941.2 | 1872.78 | 2052.47 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
