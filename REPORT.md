@@ -1,31 +1,29 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-24 22:47 IST | **Stocks Scanned:** 2075 NSE Equities
+**Last Updated (IST):** 2026-12-25 17:28 IST | **Stocks Scanned:** 2075 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.9%)`
-**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 7 -> Fundamental Passed: 0 -> Master Bought: 0
+**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 8 -> Fundamental Passed: 1 -> Master Bought: 1
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
 | Strategy | Total | Open | Closed | Wins | Losses | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Net ROI % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **S1_Master_Breakout_VCP** | 148 | 61 | 87 | 17 | 70 | 19.5% | 2,831,075 | -28,097 | +10,057 | **-0.64%** |
-| **S2_MACD_200EMA_Bounce** | 85 | 22 | 63 | 16 | 47 | 25.4% | 1,641,411 | -13,956 | +51 | **-0.85%** |
-| **S3_Channel_Support_Swing** | 345 | 143 | 202 | 62 | 140 | 30.7% | 6,691,627 | -19,733 | -188 | **-0.30%** |
-| **S4_20EMA_Momentum_Pullback** | 337 | 113 | 224 | 42 | 182 | 18.8% | 6,489,609 | -58,255 | +28,795 | **-0.45%** |
+| **S2_MACD_200EMA_Bounce** | 85 | 21 | 64 | 16 | 48 | 25.0% | 1,641,411 | -15,031 | +51 | **-0.91%** |
+| **S3_Channel_Support_Swing** | 346 | 141 | 205 | 64 | 141 | 31.2% | 6,710,959 | -19,210 | +374 | **-0.28%** |
+| **S4_20EMA_Momentum_Pullback** | 338 | 112 | 226 | 42 | 184 | 18.6% | 6,509,595 | -60,650 | +28,795 | **-0.49%** |
 
-**Mode 1 Total:** Deployed Rs. 17,653,722 | Net P&L: Rs. -81,326 (**-0.46% ROI**)
+**Mode 1 Total:** Deployed Rs. 17,693,040 | Net P&L: Rs. -83,711 (**-0.47% ROI**)
 
 ---
 ## MODE 2: Master Smart Bot (Unlimited Slots + Strict Fundamentals + No Duplicates)
 | Portfolio | Total | Open | Closed | Wins | Losses | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Net ROI % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT** | 441 | 154 | 287 | 74 | 213 | 25.8% | 21,694,548 | -97,404 | +35,877 | **-0.28%** |
+| **MASTER SMART BOT** | 442 | 152 | 290 | 75 | 215 | 25.9% | 21,743,078 | -101,862 | +37,338 | **-0.30%** |
 
 ### Mode 2 Active Positions (Master Bot)
 
 | Date | Trigger | Stock | Fundamentals | Buy | Current | SL | Target | P&L |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 2026-11-25 | S3_Channel_Support_Swing | **ADOR.NS** | MC:2387Cr,PE:20,ROE:22%,DE:0.05,Inst:12% | 1371.7 | 1314.9 | 1278.86 | 1509.75 | -2045 (-4.1%) |
-| 2026-11-25 | S3_Channel_Support_Swing | **RBA.NS** | MC:6276Cr | 88.12 | 89.15 | 83.79 | 99.99 | +584 (+1.2%) |
 | 2026-11-26 | S3_Channel_Support_Swing | **WELCORP.NS** | MC:56854Cr | 2156.1 | 2286.8 | 2072.11 | 2595.68 | +3006 (+6.1%) |
 | 2026-11-26 | S3_Channel_Support_Swing | **SUNFLAG.NS** | MC:6537Cr | 362.05 | 373.3 | 346.19 | 418.27 | +1552 (+3.1%) |
 | 2026-11-26 | S4_20EMA_Momentum_Pullback | **ACE.NS** | MC:15303Cr,PE:30,ROE:25%,DE:0.07 | 1285.35 | 1323.2 | 1208.23 | 1516.71 | +1438 (+2.9%) |
@@ -175,15 +173,14 @@
 | 2026-12-23 | S3_Channel_Support_Swing | **INDIGO.NS** | MC:209283Cr | 5412.5 | 5300.0 | 5215.56 | 5763.78 | -1012 (-2.1%) |
 | 2026-12-23 | S3_Channel_Support_Swing | **ABBOTINDIA.NS** | MC:57213Cr | 26925.0 | 26900.0 | 25827.9 | 28333.8 | -25 (-0.1%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **VENUSPIPES.NS** | MC:4148Cr,PE:36,ROE:16%,DE:0.53,Inst:20% | 1808.0 | 1808.0 | 1732.5 | 2034.5 | +0 (+0.0%) |
-| 2026-12-24 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | MC:7483Cr,PE:26,ROE:16%,DE:0.46 | 475.85 | 475.85 | 447.3 | 561.5 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | MC:4577Cr,PE:23,DE:0.26 | 102.96 | 102.96 | 96.32 | 121.8 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | MC:7006Cr,DE:0.13,Inst:38% | 694.4 | 694.4 | 675.18 | 752.06 | +0 (+0.0%) |
+| 2026-12-25 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | MC:32458Cr,ROE:23%,DE:0.08,Inst:35% | 1941.2 | 1941.2 | 1872.78 | 2052.47 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
 | Buy Date | Sell Date | Trigger | Stock | Buy | Sell | Reason | Net P&L |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 2026-12-16 | 2026-12-18 | S4_20EMA_Momentum_Pullback | **ANANDRATHI.NS** | 2412.5 | 2582.29 | TARGET_HIT | +3396 (+7.0%) |
 | 2026-12-16 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **BELRISE.NS** | 245.03 | 267.11 | TARGET_HIT | +4504 (+9.0%) |
 | 2026-12-16 | 2026-12-22 | S3_Channel_Support_Swing | **TEXINFRA.NS** | 120.15 | 127.51 | TARGET_HIT | +3062 (+6.1%) |
 | 2026-12-16 | 2026-12-22 | S3_Channel_Support_Swing | **PNBHOUSING.NS** | 1120.3 | 1078.0 | SL_HIT | -1861 (-3.8%) |
@@ -213,13 +210,12 @@
 | 2026-12-21 | 2026-12-23 | S3_Channel_Support_Swing | **YASHO.NS** | 3458.0 | 3718.34 | TARGET_HIT | +3645 (+7.5%) |
 | 2026-12-22 | 2026-12-23 | S3_Channel_Support_Swing | **BLUESTARCO.NS** | 1698.0 | 1639.34 | SL_HIT | -1701 (-3.5%) |
 | 2026-12-23 | 2026-12-24 | CONFLUENCE:S2+S3 | **INNOVACAP.NS** | 962.1 | 947.71 | SL_HIT | -734 (-1.5%) |
+| 2026-12-24 | 2026-12-25 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | 475.85 | 447.3 | SL_HIT | -2998 (-6.0%) |
 
 ### Mode 1 Active Positions (Individual Lab)
 
 | Date | Strategy | Stock | Buy | Current | SL | Target | P&L |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 2026-11-25 | S3_Channel_Support_Swing | **ADOR.NS** | 1371.7 | 1314.9 | 1278.86 | 1509.75 | -795 (-4.1%) |
-| 2026-11-25 | S3_Channel_Support_Swing | **RBA.NS** | 88.12 | 89.15 | 83.79 | 99.99 | +233 (+1.2%) |
 | 2026-11-26 | S3_Channel_Support_Swing | **WELCORP.NS** | 2156.1 | 2286.8 | 2072.11 | 2595.68 | +1176 (+6.1%) |
 | 2026-11-26 | S3_Channel_Support_Swing | **SUNFLAG.NS** | 362.05 | 373.3 | 346.19 | 418.27 | +619 (+3.1%) |
 | 2026-11-26 | S2_MACD_200EMA_Bounce | **WELCORP.NS** | 2241.2 | 2286.8 | 2061.9 | 2510.14 | +365 (+2.0%) |
@@ -542,30 +538,24 @@
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **TIPSMUSIC.NS** | 774.4 | 775.3 | 742.5 | 870.1 | +22 (+0.1%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **EIMCOELECO.NS** | 2864.6 | 2905.7 | 2717.25 | 3306.64 | +247 (+1.4%) |
 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **CPPLUS.NS** | 4434.0 | 4393.8 | 4167.96 | 5232.12 | -161 (-0.9%) |
-| 2026-12-24 | S2_MACD_200EMA_Bounce | **RML.NS** | 1139.9 | 1139.9 | 1076.66 | 1234.76 | +0 (+0.0%) |
 | 2026-12-24 | S2_MACD_200EMA_Bounce | **NAZARA.NS** | 377.5 | 377.5 | 347.3 | 422.8 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **FILATEX.NS** | 102.96 | 102.96 | 96.32 | 121.8 | -0 (-0.0%) |
-| 2026-12-24 | S3_Channel_Support_Swing | **RML.NS** | 1139.9 | 1139.9 | 1038.02 | 1203.74 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **ACMESOLAR.NS** | 404.9 | 404.9 | 374.95 | 432.23 | -0 (-0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **NAZARA.NS** | 377.5 | 377.5 | 353.78 | 404.71 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **GLAXO.NS** | 2749.3 | 2749.3 | 2648.55 | 2989.8 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **STYLAMIND.NS** | 3223.1 | 3223.1 | 3082.1 | 3389.66 | +0 (+0.0%) |
 | 2026-12-24 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | 1941.2 | 1941.2 | 1872.78 | 2052.47 | -0 (-0.0%) |
-| 2026-12-24 | S4_20EMA_Momentum_Pullback | **TPLPLASTEH.NS** | 83.76 | 83.76 | 78.73 | 98.84 | +0 (+0.0%) |
-| 2026-12-24 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 71.1 | 89.26 | -0 (-0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | 694.4 | 694.4 | 675.18 | 752.06 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **LICHSGFIN.NS** | 572.0 | 572.0 | 537.68 | 674.96 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **VENUSPIPES.NS** | 1808.0 | 1808.0 | 1732.5 | 2034.5 | +0 (+0.0%) |
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **GLAND.NS** | 3362.1 | 3362.1 | 3308.68 | 3522.36 | +0 (+0.0%) |
+| 2026-12-25 | S3_Channel_Support_Swing | **PAYTM.NS** | 1611.0 | 1611.0 | 1548.6 | 1831.1 | +0 (+0.0%) |
+| 2026-12-25 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | 475.85 | 475.85 | 447.3 | 561.5 | +0 (+0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
 | Buy Date | Sell Date | Strategy | Stock | Buy | Sell | Reason | Net P&L |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 2026-12-18 | 2026-12-22 | S2_MACD_200EMA_Bounce | **KPIL.NS** | 1340.9 | 1286.13 | SL_HIT | -767 (-4.1%) |
-| 2026-12-18 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **INDSWFTLAB.NS** | 341.05 | 329.22 | SL_HIT | -686 (-3.5%) |
-| 2026-12-18 | 2026-12-21 | S4_20EMA_Momentum_Pullback | **LENSKART.NS** | 729.3 | 713.99 | SL_HIT | -413 (-2.1%) |
-| 2026-12-18 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **CEIGALL.NS** | 387.0 | 375.01 | SL_HIT | -611 (-3.1%) |
 | 2026-12-18 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **MANCREDIT.NS** | 295.85 | 278.1 | SL_HIT | -1189 (-6.0%) |
 | 2026-12-18 | 2026-12-22 | S4_20EMA_Momentum_Pullback | **CNL.NS** | 1329.7 | 1282.05 | SL_HIT | -715 (-3.6%) |
 | 2026-12-18 | 2026-12-23 | S4_20EMA_Momentum_Pullback | **BAJFINANCE.NS** | 1088.0 | 1055.24 | SL_HIT | -590 (-3.0%) |
@@ -592,3 +582,7 @@
 | 2026-12-22 | 2026-12-23 | S3_Channel_Support_Swing | **BLUESTARCO.NS** | 1698.0 | 1639.34 | SL_HIT | -645 (-3.5%) |
 | 2026-12-23 | 2026-12-24 | S2_MACD_200EMA_Bounce | **INNOVACAP.NS** | 962.1 | 947.71 | SL_HIT | -288 (-1.5%) |
 | 2026-12-23 | 2026-12-24 | S3_Channel_Support_Swing | **MANORAMA.NS** | 1709.4 | 1643.75 | SL_HIT | -722 (-3.8%) |
+| 2026-12-24 | 2026-12-25 | S2_MACD_200EMA_Bounce | **RML.NS** | 1139.9 | 1076.66 | SL_HIT | -1075 (-5.5%) |
+| 2026-12-24 | 2026-12-25 | S3_Channel_Support_Swing | **RML.NS** | 1139.9 | 1203.74 | TARGET_HIT | +1085 (+5.6%) |
+| 2026-12-24 | 2026-12-25 | S4_20EMA_Momentum_Pullback | **TPLPLASTEH.NS** | 83.76 | 78.73 | SL_HIT | -1197 (-6.0%) |
+| 2026-12-24 | 2026-12-25 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 71.1 | SL_HIT | -1199 (-6.0%) |
