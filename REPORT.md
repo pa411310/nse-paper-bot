@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-29 01:48 IST | **Stocks Scanned:** 2084 NSE Equities
+**Last Updated (IST):** 2026-12-29 02:20 IST | **Stocks Scanned:** 2084 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.5%)`
-**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 12 -> Fundamental Passed: 2 -> Master Bought: 2
+**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 2 | S3: 18 | S4: 10) -> Master Clean: 10 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -536,7 +536,7 @@
 | 2026-12-29 | S3_Channel_Support_Swing | **RML.NS** | 1139.9 | 1139.9 | 1038.02 | 1203.74 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **RGL.NS** | 140.32 | 140.32 | 132.3 | 153.05 | +0 (+0.0%) |
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **TPLPLASTEH.NS** | 83.76 | 83.76 | 78.73 | 98.84 | +0 (+0.0%) |
-| 2026-12-29 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 71.1 | 89.26 | +0 (+0.0%) |
+| 2026-12-29 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 75.64 | 71.1 | 89.26 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
