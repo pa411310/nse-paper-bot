@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-28 19:27 IST | **Stocks Scanned:** 2084 NSE Equities
+**Last Updated (IST):** 2026-12-28 23:30 IST | **Stocks Scanned:** 2084 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.5%)`
-**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 1 | S3: 37 | S4: 14) -> Master Clean: 35 -> Fundamental Passed: 20 -> Master Bought: 20
+**Today's Signal Funnel:** Raw Signals (S1: 1 | S2: 1 | S3: 37 | S4: 14) -> Master Clean: 15 -> Fundamental Passed: 12 -> Master Bought: 12
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -18,7 +18,7 @@
 ## MODE 2: Master Smart Bot (Unlimited Slots + Strict Fundamentals + No Duplicates)
 | Portfolio | Total | Open | Closed | Wins | Losses | Win Rate | Deployed (Rs.) | Realized (Rs.) | Unrealized (Rs.) | Net ROI % |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MASTER SMART BOT** | 462 | 151 | 311 | 82 | 229 | 26.4% | 22,733,987 | -125,131 | +52,459 | **-0.32%** |
+| **MASTER SMART BOT** | 474 | 163 | 311 | 82 | 229 | 26.4% | 23,307,025 | -125,131 | +52,459 | **-0.31%** |
 
 ### Mode 2 Active Positions (Master Bot)
 
@@ -156,25 +156,37 @@
 | 2026-12-24 | S4_20EMA_Momentum_Pullback | **NEPHROPLUS.NS** | MC:7006Cr,DE:0.13,Inst:38% | 694.4 | 704.7 | 675.18 | 752.06 | +742 (+1.5%) |
 | 2026-12-25 | S3_Channel_Support_Swing | **LALPATHLAB.NS** | MC:32458Cr,ROE:23%,DE:0.08,Inst:35% | 1941.2 | 1939.0 | 1872.78 | 2052.47 | -55 (-0.1%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **HCLTECH.NS** | MC:381634Cr,PE:21,ROE:25%,DE:0.08,Inst:28% | 1410.0 | 1410.0 | 1341.82 | 1588.75 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **SPORTKING.NS** | MC:2881Cr,PE:12,ROE:20%,DE:0.43 | 226.4 | 226.4 | 217.17 | 269.86 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **SPORTKING.NS** | MC:2881Cr,PE:12,ROE:20%,DE:0.43 | 226.4 | 226.4 | 217.17 | 269.86 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **TECHM.NS** | MC:168820Cr,PE:29,ROE:19%,DE:0.07,Inst:43% | 904.2 | 904.2 | 866.52 | 969.11 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **ROLEXRINGS.NS** | MC:5008Cr,PE:28,ROE:16%,Inst:29% | 190.93 | 190.93 | 178.41 | 210.38 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **THOMASCOOK.NS** | MC:5788Cr,PE:28,DE:0.22,Inst:11% | 123.06 | 123.06 | 116.32 | 139.18 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **ROLEXRINGS.NS** | MC:5008Cr,PE:28,ROE:16%,Inst:29% | 190.93 | 190.93 | 178.41 | 210.38 | -0 (-0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **THOMASCOOK.NS** | MC:5788Cr,PE:28,DE:0.22,Inst:11% | 123.06 | 123.06 | 116.32 | 139.18 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **BHARTIARTL.NS** | MC:1214446Cr,PE:38,ROE:21%,Inst:36% | 1946.4 | 1946.4 | 1891.99 | 2124.84 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **ANGELONE.NS** | MC:34783Cr,PE:31,ROE:18%,Inst:27% | 380.0 | 380.0 | 363.38 | 406.74 | +0 (+0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **PROTEAN.NS** | MC:2957Cr,PE:39,DE:0.12,Inst:11% | 725.2 | 725.2 | 697.95 | 806.95 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **PERSISTENT.NS** | MC:100533Cr,ROE:23%,DE:0.07,Inst:46% | 6108.0 | 6108.0 | 5862.36 | 6439.95 | +0 (+0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **MBAPL.NS** | MC:8509Cr,PE:42,ROE:29% | 194.21 | 194.21 | 189.45 | 208.5 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **PNB.NS** | MC:165958Cr,ROE:15%,Inst:19% | 144.4 | 144.4 | 135.09 | 153.4 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **PNB.NS** | MC:165958Cr,ROE:15%,Inst:19% | 144.4 | 144.4 | 135.09 | 153.4 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **IDFCFIRSTB.NS** | MC:69881Cr,PE:23,Inst:47% | 80.97 | 80.97 | 75.86 | 88.08 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **BAJAJHLDNG.NS** | MC:129968Cr,PE:14,Inst:13% | 11678.0 | 11678.0 | 11031.86 | 12770.01 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **FEDERALBNK.NS** | MC:84507Cr,PE:17,Inst:59% | 342.0 | 342.0 | 325.21 | 374.27 | +0 (+0.0%) |
 | 2026-12-28 | S2_MACD_200EMA_Bounce | **HNDFDS.NS** | MC:6793Cr,PE:41,Inst:14% | 560.0 | 560.0 | 549.93 | 575.1 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **GAIL.NS** | MC:119100Cr,DE:0.25,Inst:28% | 181.14 | 181.14 | 173.51 | 195.58 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **GAIL.NS** | MC:119100Cr,DE:0.25,Inst:28% | 181.14 | 181.14 | 173.51 | 195.58 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **YATHARTH.NS** | MC:11795Cr,DE:0.25,Inst:11% | 1078.4 | 1078.4 | 1034.98 | 1157.31 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **BANKINDIA.NS** | MC:72483Cr,Inst:15% | 159.21 | 159.21 | 151.59 | 182.16 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **DCBBANK.NS** | MC:6637Cr,Inst:37% | 205.95 | 205.95 | 195.06 | 230.32 | +0 (+0.0%) |
-| 2026-12-28 | S4_20EMA_Momentum_Pullback | **ORIENTHOT.NS** | MC:3191Cr,DE:0.14 | 178.7 | 178.7 | 170.4 | 203.6 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **DCBBANK.NS** | MC:6637Cr,Inst:37% | 205.95 | 205.95 | 195.06 | 230.32 | -0 (-0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **ORIENTHOT.NS** | MC:3191Cr,DE:0.14 | 178.7 | 178.7 | 170.4 | 203.6 | -0 (-0.0%) |
+| 2026-12-28 | CONFLUENCE:S3+S4 | **GLAXO.NS** | MC:47630Cr | 2811.6 | 2811.6 | 2698.34 | 3151.37 | +0 (+0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **SUDEEPPHRM.NS** | MC:18083Cr | 1601.0 | 1601.0 | 1504.94 | 1889.18 | +0 (+0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **ZOTA.NS** | MC:4834Cr | 1395.8 | 1395.8 | 1344.32 | 1550.24 | +0 (+0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **QUADFUTURE.NS** | MC:1903Cr | 475.95 | 475.95 | 447.39 | 561.62 | +0 (+0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **SONACOMS.NS** | MC:62899Cr | 1005.0 | 1005.0 | 959.76 | 1140.73 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **GESHIP.NS** | MC:20963Cr | 1579.1 | 1579.1 | 1472.94 | 1732.5 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **OPTIEMUS.NS** | MC:6434Cr | 713.65 | 713.65 | 680.02 | 786.16 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **PNBHOUSING.NS** | MC:29069Cr | 1113.9 | 1113.9 | 1034.98 | 1179.59 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **GABRIEL.NS** | MC:27938Cr | 1457.9 | 1457.9 | 1370.24 | 1559.25 | +0 (+0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **RKFORGE.NS** | MC:16933Cr | 912.5 | 912.5 | 857.75 | 1076.75 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **POWERINDIA.NS** | MC:138620Cr | 31100.0 | 31100.0 | 29468.6 | 33264.0 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **PANAMAPET.NS** | MC:2596Cr | 431.95 | 431.95 | 416.89 | 470.25 | +0 (+0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
@@ -501,14 +513,14 @@
 | 2026-12-25 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | 475.85 | 486.5 | 447.3 | 561.5 | +447 (+2.2%) |
 | 2026-12-28 | S1_Master_Breakout_VCP | **NEPHROPLUS.NS** | 704.7 | 704.7 | 671.13 | 771.85 | +0 (+0.0%) |
 | 2026-12-28 | S2_MACD_200EMA_Bounce | **HNDFDS.NS** | 560.0 | 560.0 | 549.93 | 575.1 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **MAGADSUGAR.NS** | 534.55 | 534.55 | 507.88 | 642.41 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **SPORTKING.NS** | 226.4 | 226.4 | 217.17 | 269.86 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **THOMASCOOK.NS** | 123.06 | 123.06 | 116.32 | 139.18 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **MAGADSUGAR.NS** | 534.55 | 534.55 | 507.88 | 642.41 | -0 (-0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **SPORTKING.NS** | 226.4 | 226.4 | 217.17 | 269.86 | -0 (-0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **THOMASCOOK.NS** | 123.06 | 123.06 | 116.32 | 139.18 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **HCLTECH.NS** | 1410.0 | 1410.0 | 1341.82 | 1588.75 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **ROLEXRINGS.NS** | 190.93 | 190.93 | 178.41 | 210.38 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **ROLEXRINGS.NS** | 190.93 | 190.93 | 178.41 | 210.38 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **IDFCFIRSTB.NS** | 80.97 | 80.97 | 75.86 | 88.08 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **OPTIEMUS.NS** | 713.65 | 713.65 | 680.02 | 786.16 | +0 (+0.0%) |
-| 2026-12-28 | S3_Channel_Support_Swing | **PATELRMART.NS** | 238.39 | 238.39 | 223.24 | 256.35 | +0 (+0.0%) |
+| 2026-12-28 | S3_Channel_Support_Swing | **PATELRMART.NS** | 238.39 | 238.39 | 223.24 | 256.35 | -0 (-0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **GABRIEL.NS** | 1457.9 | 1457.9 | 1370.24 | 1559.25 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **PANAMAPET.NS** | 431.95 | 431.95 | 416.89 | 470.25 | +0 (+0.0%) |
 | 2026-12-28 | S3_Channel_Support_Swing | **BHARTIARTL.NS** | 1946.4 | 1946.4 | 1891.99 | 2124.84 | +0 (+0.0%) |
@@ -518,7 +530,7 @@
 | 2026-12-28 | S3_Channel_Support_Swing | **PERSISTENT.NS** | 6108.0 | 6108.0 | 5862.36 | 6439.95 | +0 (+0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **SUDEEPPHRM.NS** | 1601.0 | 1601.0 | 1504.94 | 1889.18 | +0 (+0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **ZOTA.NS** | 1395.8 | 1395.8 | 1344.32 | 1550.24 | +0 (+0.0%) |
-| 2026-12-28 | S4_20EMA_Momentum_Pullback | **ORIENTHOT.NS** | 178.7 | 178.7 | 170.4 | 203.6 | +0 (+0.0%) |
+| 2026-12-28 | S4_20EMA_Momentum_Pullback | **ORIENTHOT.NS** | 178.7 | 178.7 | 170.4 | 203.6 | -0 (-0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **SKFINDUS.NS** | 2730.6 | 2730.6 | 2645.48 | 2985.97 | +0 (+0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **PROTEAN.NS** | 725.2 | 725.2 | 697.95 | 806.95 | +0 (+0.0%) |
 | 2026-12-28 | S4_20EMA_Momentum_Pullback | **UNOMINDA.NS** | 1390.0 | 1390.0 | 1318.38 | 1604.85 | +0 (+0.0%) |
