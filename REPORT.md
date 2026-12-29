@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-29 18:51 IST | **Stocks Scanned:** 2085 NSE Equities
+**Last Updated (IST):** 2026-12-29 21:23 IST | **Stocks Scanned:** 2085 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.9%)`
-**Today's Signal Funnel:** Raw Signals (S1: 3 | S2: 2 | S3: 26 | S4: 8) -> Master Clean: 22 -> Fundamental Passed: 11 -> Master Bought: 11
+**Today's Signal Funnel:** Raw Signals (S1: 3 | S2: 2 | S3: 26 | S4: 8) -> Master Clean: 11 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -180,8 +180,8 @@
 | 2026-12-29 | CONFLUENCE:S2+S3 | **VINDHYATEL.NS** | MC:2673Cr,PE:10,DE:0.33 | 2256.3 | 2256.3 | 2160.39 | 2509.65 | +0 (+0.0%) |
 | 2026-12-29 | CONFLUENCE:S1+S4 | **KRISHANA.NS** | MC:7990Cr,PE:33,ROE:43% | 258.48 | 258.48 | 246.61 | 294.09 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **BANCOINDIA.NS** | MC:9851Cr,PE:19,ROE:30%,DE:0.28 | 688.75 | 688.75 | 663.51 | 825.66 | +0 (+0.0%) |
-| 2026-12-29 | S3_Channel_Support_Swing | **NITINSPIN.NS** | MC:4141Cr,PE:16,ROE:18%,Inst:16% | 736.6 | 736.6 | 687.18 | 787.0 | +0 (+0.0%) |
-| 2026-12-29 | S3_Channel_Support_Swing | **SAREGAMA.NS** | MC:10549Cr,PE:44,DE:0.56,Inst:14% | 549.55 | 549.55 | 525.48 | 624.99 | +0 (+0.0%) |
+| 2026-12-29 | S3_Channel_Support_Swing | **NITINSPIN.NS** | MC:4141Cr,PE:16,ROE:18%,Inst:16% | 736.6 | 736.6 | 687.18 | 787.0 | -0 (-0.0%) |
+| 2026-12-29 | S3_Channel_Support_Swing | **SAREGAMA.NS** | MC:10549Cr,PE:44,DE:0.56,Inst:14% | 549.55 | 549.55 | 525.48 | 624.99 | -0 (-0.0%) |
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **ZENSARTECH.NS** | MC:12709Cr,PE:16,ROE:17%,Inst:27% | 559.5 | 559.5 | 534.7 | 633.9 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **INDNIPPON.NS** | MC:2465Cr,PE:22,DE:0.16 | 1089.9 | 1089.9 | 1046.84 | 1344.72 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **JUSTDIAL.NS** | MC:5693Cr,PE:11,Inst:13% | 669.4 | 669.4 | 644.89 | 726.12 | +0 (+0.0%) |
@@ -521,11 +521,11 @@
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **TPLPLASTEH.NS** | 83.76 | 84.21 | 78.73 | 98.84 | +107 (+0.5%) |
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **PAISALO.NS** | 75.64 | 71.51 | 71.1 | 89.26 | -1090 (-5.5%) |
 | 2026-12-29 | S1_Master_Breakout_VCP | **KRISHANA.NS** | 258.48 | 258.48 | 244.67 | 286.1 | +0 (+0.0%) |
-| 2026-12-29 | S1_Master_Breakout_VCP | **EIMCOELECO.NS** | 2976.2 | 2976.2 | 2719.96 | 3488.68 | +0 (+0.0%) |
+| 2026-12-29 | S1_Master_Breakout_VCP | **EIMCOELECO.NS** | 2976.2 | 2976.2 | 2719.96 | 3488.68 | -0 (-0.0%) |
 | 2026-12-29 | S1_Master_Breakout_VCP | **AGARWALEYE.NS** | 592.7 | 592.7 | 555.93 | 666.24 | +0 (+0.0%) |
 | 2026-12-29 | S2_MACD_200EMA_Bounce | **VINDHYATEL.NS** | 2256.3 | 2256.3 | 2160.39 | 2400.16 | +0 (+0.0%) |
 | 2026-12-29 | S2_MACD_200EMA_Bounce | **TATACAP.NS** | 343.0 | 343.0 | 336.47 | 352.8 | +0 (+0.0%) |
-| 2026-12-29 | S3_Channel_Support_Swing | **SPECTRUM.NS** | 3593.4 | 3593.4 | 3219.3 | 4029.0 | +0 (+0.0%) |
+| 2026-12-29 | S3_Channel_Support_Swing | **SPECTRUM.NS** | 3593.4 | 3593.4 | 3219.3 | 4029.0 | -0 (-0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **GFLLIMITED.NS** | 63.18 | 63.18 | 59.85 | 74.55 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **BANCOINDIA.NS** | 688.75 | 688.75 | 663.51 | 825.66 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **VINDHYATEL.NS** | 2256.3 | 2256.3 | 2051.14 | 2509.65 | +0 (+0.0%) |
@@ -533,16 +533,16 @@
 | 2026-12-29 | S3_Channel_Support_Swing | **PDSL.NS** | 442.95 | 442.95 | 421.94 | 505.89 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **RBA.NS** | 88.11 | 88.11 | 83.42 | 98.46 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **APOLLO.NS** | 410.85 | 410.85 | 394.5 | 461.14 | +0 (+0.0%) |
-| 2026-12-29 | S3_Channel_Support_Swing | **BOSCH-HCIL.NS** | 1643.1 | 1643.1 | 1534.68 | 1768.83 | +0 (+0.0%) |
+| 2026-12-29 | S3_Channel_Support_Swing | **BOSCH-HCIL.NS** | 1643.1 | 1643.1 | 1534.68 | 1768.83 | -0 (-0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **TASTYBITE.NS** | 9612.0 | 9612.0 | 9212.0 | 10593.0 | +0 (+0.0%) |
-| 2026-12-29 | S3_Channel_Support_Swing | **NITINSPIN.NS** | 736.6 | 736.6 | 687.18 | 787.0 | +0 (+0.0%) |
+| 2026-12-29 | S3_Channel_Support_Swing | **NITINSPIN.NS** | 736.6 | 736.6 | 687.18 | 787.0 | -0 (-0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **JUSTDIAL.NS** | 669.4 | 669.4 | 644.89 | 726.12 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **SANGAMIND.NS** | 709.65 | 709.65 | 670.32 | 753.04 | +0 (+0.0%) |
 | 2026-12-29 | S3_Channel_Support_Swing | **MCX.NS** | 3869.0 | 3869.0 | 3725.27 | 4137.11 | +0 (+0.0%) |
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **KRISHANA.NS** | 258.48 | 258.48 | 246.61 | 294.09 | +0 (+0.0%) |
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **SAKAR.NS** | 1009.5 | 1009.5 | 962.68 | 1149.97 | +0 (+0.0%) |
 | 2026-12-29 | S4_20EMA_Momentum_Pullback | **ZENSARTECH.NS** | 559.5 | 559.5 | 534.7 | 633.9 | +0 (+0.0%) |
-| 2026-12-29 | S4_20EMA_Momentum_Pullback | **NUVAMA.NS** | 1788.6 | 1788.6 | 1743.19 | 1924.82 | +0 (+0.0%) |
+| 2026-12-29 | S4_20EMA_Momentum_Pullback | **NUVAMA.NS** | 1788.6 | 1788.6 | 1743.19 | 1924.82 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
