@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-30 18:06 IST | **Stocks Scanned:** 2084 NSE Equities
+**Last Updated (IST):** 2026-12-30 20:53 IST | **Stocks Scanned:** 2084 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -1.7%)`
-**Today's Signal Funnel:** Raw Signals (S1: 15 | S2: 2 | S3: 13 | S4: 35) -> Master Clean: 32 -> Fundamental Passed: 6 -> Master Bought: 6
+**Today's Signal Funnel:** Raw Signals (S1: 15 | S2: 2 | S3: 13 | S4: 35) -> Master Clean: 26 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -409,40 +409,40 @@
 | 2026-12-30 | S1_Master_Breakout_VCP | **NGLFINE.NS** | 3238.6 | 3238.6 | 2958.94 | 3797.92 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **CPPLUS.NS** | 4720.5 | 4720.5 | 4361.87 | 5437.76 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **PHOENIXLTD.NS** | 2402.3 | 2402.3 | 2244.09 | 2718.72 | +0 (+0.0%) |
-| 2026-12-30 | S1_Master_Breakout_VCP | **TBOTEK.NS** | 1577.7 | 1577.7 | 1469.59 | 1793.92 | +0 (+0.0%) |
+| 2026-12-30 | S1_Master_Breakout_VCP | **TBOTEK.NS** | 1577.7 | 1577.7 | 1469.59 | 1793.92 | -0 (-0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **DIVISLAB.NS** | 13290.0 | 13290.0 | 12685.07 | 14499.86 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **AETHER.NS** | 2150.0 | 2150.0 | 1996.0 | 2457.99 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **LENSKART.NS** | 745.0 | 745.0 | 707.93 | 819.13 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **CRAFTSMAN.NS** | 14193.0 | 14193.0 | 13252.48 | 16074.05 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **GLENMARK.NS** | 3412.5 | 3412.5 | 3226.64 | 3784.22 | +0 (+0.0%) |
-| 2026-12-30 | S1_Master_Breakout_VCP | **BIOCON.NS** | 448.4 | 448.4 | 426.06 | 493.09 | +0 (+0.0%) |
+| 2026-12-30 | S1_Master_Breakout_VCP | **BIOCON.NS** | 448.4 | 448.4 | 426.06 | 493.09 | -0 (-0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **BAJFINANCE.NS** | 1115.4 | 1115.4 | 1060.11 | 1225.98 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **WELCORP.NS** | 2379.8 | 2379.8 | 2202.82 | 2733.76 | +0 (+0.0%) |
 | 2026-12-30 | S1_Master_Breakout_VCP | **PAYTM.NS** | 1700.0 | 1700.0 | 1589.85 | 1920.3 | +0 (+0.0%) |
 | 2026-12-30 | S2_MACD_200EMA_Bounce | **AJANTPHARM.NS** | 3326.8 | 3326.8 | 3215.25 | 3494.13 | +0 (+0.0%) |
-| 2026-12-30 | S2_MACD_200EMA_Bounce | **ACMESOLAR.NS** | 410.55 | 410.55 | 377.71 | 459.82 | +0 (+0.0%) |
+| 2026-12-30 | S2_MACD_200EMA_Bounce | **ACMESOLAR.NS** | 410.55 | 410.55 | 377.71 | 459.82 | -0 (-0.0%) |
 | 2026-12-30 | S3_Channel_Support_Swing | **ARIS.NS** | 187.16 | 187.16 | 166.81 | 218.76 | +0 (+0.0%) |
 | 2026-12-30 | S3_Channel_Support_Swing | **AYMSYNTEX.NS** | 250.75 | 250.75 | 223.1 | 289.67 | +0 (+0.0%) |
 | 2026-12-30 | S3_Channel_Support_Swing | **WOCKPHARMA.NS** | 2313.1 | 2313.1 | 2162.76 | 2570.04 | +0 (+0.0%) |
-| 2026-12-30 | S3_Channel_Support_Swing | **AXISCADES.NS** | 1862.7 | 1862.7 | 1657.18 | 1968.52 | +0 (+0.0%) |
+| 2026-12-30 | S3_Channel_Support_Swing | **AXISCADES.NS** | 1862.7 | 1862.7 | 1657.18 | 1968.52 | -0 (-0.0%) |
 | 2026-12-30 | S3_Channel_Support_Swing | **LGEINDIA.NS** | 1650.8 | 1650.8 | 1579.76 | 1785.17 | +0 (+0.0%) |
 | 2026-12-30 | S3_Channel_Support_Swing | **PVRINOX.NS** | 1616.3 | 1616.3 | 1539.58 | 1737.45 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **FLUOROCHEM.NS** | 5605.5 | 5605.5 | 5269.17 | 6614.49 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **SANSERA.NS** | 5511.5 | 5511.5 | 5187.6 | 6483.2 | +0 (+0.0%) |
-| 2026-12-30 | S4_20EMA_Momentum_Pullback | **GLAND.NS** | 3370.9 | 3370.9 | 3268.98 | 3676.66 | +0 (+0.0%) |
-| 2026-12-30 | S4_20EMA_Momentum_Pullback | **TBOTEK.NS** | 1577.7 | 1577.7 | 1483.04 | 1861.69 | +0 (+0.0%) |
+| 2026-12-30 | S4_20EMA_Momentum_Pullback | **GLAND.NS** | 3370.9 | 3370.9 | 3268.98 | 3676.66 | -0 (-0.0%) |
+| 2026-12-30 | S4_20EMA_Momentum_Pullback | **TBOTEK.NS** | 1577.7 | 1577.7 | 1483.04 | 1861.69 | -0 (-0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **LENSKART.NS** | 745.0 | 745.0 | 709.58 | 851.25 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **RUBICON.NS** | 2145.8 | 2145.8 | 2017.05 | 2532.04 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **WOCKPHARMA.NS** | 2313.1 | 2313.1 | 2211.66 | 2617.42 | +0 (+0.0%) |
-| 2026-12-30 | S4_20EMA_Momentum_Pullback | **ACMESOLAR.NS** | 410.55 | 410.55 | 400.11 | 441.87 | +0 (+0.0%) |
+| 2026-12-30 | S4_20EMA_Momentum_Pullback | **ACMESOLAR.NS** | 410.55 | 410.55 | 400.11 | 441.87 | -0 (-0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **AEQUS.NS** | 239.94 | 239.94 | 228.69 | 273.69 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **GABRIEL.NS** | 1531.4 | 1531.4 | 1439.52 | 1807.05 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **GRASIM.NS** | 3176.0 | 3176.0 | 3043.66 | 3573.03 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **STEELCAS.NS** | 364.0 | 364.0 | 347.64 | 413.08 | +0 (+0.0%) |
-| 2026-12-30 | S4_20EMA_Momentum_Pullback | **LODHA.NS** | 1220.1 | 1220.1 | 1181.47 | 1336.0 | +0 (+0.0%) |
+| 2026-12-30 | S4_20EMA_Momentum_Pullback | **LODHA.NS** | 1220.1 | 1220.1 | 1181.47 | 1336.0 | -0 (-0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **TVSMOTOR.NS** | 4349.0 | 4349.0 | 4223.64 | 4725.09 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **BAJFINANCE.NS** | 1115.4 | 1115.4 | 1067.22 | 1259.94 | +0 (+0.0%) |
-| 2026-12-30 | S4_20EMA_Momentum_Pullback | **BLSE.NS** | 181.09 | 181.09 | 170.22 | 213.69 | +0 (+0.0%) |
+| 2026-12-30 | S4_20EMA_Momentum_Pullback | **BLSE.NS** | 181.09 | 181.09 | 170.22 | 213.69 | -0 (-0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **DYNAMATECH.NS** | 14900.0 | 14900.0 | 14178.78 | 17063.66 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **WELCORP.NS** | 2379.8 | 2379.8 | 2283.93 | 2667.41 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **PAYTM.NS** | 1700.0 | 1700.0 | 1606.28 | 1981.17 | +0 (+0.0%) |
@@ -451,7 +451,7 @@
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **SPECTRUM.NS** | 3741.5 | 3741.5 | 3517.01 | 4414.97 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **ITCHOTELS.NS** | 199.83 | 199.83 | 195.02 | 214.26 | +0 (+0.0%) |
 | 2026-12-30 | S4_20EMA_Momentum_Pullback | **TRENT.NS** | 3309.5 | 3309.5 | 3242.25 | 3511.25 | +0 (+0.0%) |
-| 2026-12-30 | S4_20EMA_Momentum_Pullback | **POONAWALLA.NS** | 525.55 | 525.55 | 510.1 | 571.91 | +0 (+0.0%) |
+| 2026-12-30 | S4_20EMA_Momentum_Pullback | **POONAWALLA.NS** | 525.55 | 525.55 | 510.1 | 571.91 | -0 (-0.0%) |
 
 ### Mode 1 Closed Trades (Latest 30)
 
