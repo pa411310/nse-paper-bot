@@ -511,4 +511,4 @@ trade_id,strategy,stock,status,buy_date,buy_price,qty,stop_loss,target,sell_date
 510,S3_Channel_Support_Swing,ICIL.NS,OPEN,2026-12-31,685.95,72,622.3,721.71,,,,685.95,0.0,0.0,"MC:13585Cr,DE:0.52,Inst:14%"
 511,S3_Channel_Support_Swing,ASAHIINDIA.NS,OPEN,2026-12-31,1150.0,43,1098.68,1237.3,,,,1150.0,0.0,0.0,"MC:29316Cr,DE:0.54,Inst:11%"
 512,S3_Channel_Support_Swing,YASHO.NS,OPEN,2026-12-31,3528.7,14,3332.98,3833.28,,,,3528.7,-0.0,-0.0,"MC:4254Cr,ROE:18%"
-513,S4_20EMA_Momentum_Pullback,TBOTEK.NS,OPEN,2026-12-31,1660.6,30,1560.96,1959.51,,,,1660.6,0.0,0.0,"MC:17772Cr,ROE:17%,DE:0.39,Inst:29%"
+513,S4_20EMA_Momentum_Pullback,TBOTEK.NS,OPEN,2026-12-31,1660.6,30,1560.96,1959.51,,,,1660.6,-0.0,-0.0,"MC:17772Cr,ROE:17%,DE:0.39,Inst:29%"

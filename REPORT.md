@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2026-12-31 21:03 IST | **Stocks Scanned:** 2085 NSE Equities
+**Last Updated (IST):** 2026-12-31 22:59 IST | **Stocks Scanned:** 2085 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.8%)`
-**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 83 | S4: 12) -> Master Clean: 27 -> Fundamental Passed: 1 -> Master Bought: 1
+**Today's Signal Funnel:** Raw Signals (S1: 4 | S2: 2 | S3: 83 | S4: 12) -> Master Clean: 26 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -154,7 +154,7 @@
 | 2026-12-31 | S3_Channel_Support_Swing | **ICIL.NS** | MC:13585Cr,DE:0.52,Inst:14% | 685.95 | 685.95 | 622.3 | 721.71 | +0 (+0.0%) |
 | 2026-12-31 | S3_Channel_Support_Swing | **ASAHIINDIA.NS** | MC:29316Cr,DE:0.54,Inst:11% | 1150.0 | 1150.0 | 1098.68 | 1237.3 | +0 (+0.0%) |
 | 2026-12-31 | S3_Channel_Support_Swing | **YASHO.NS** | MC:4254Cr,ROE:18% | 3528.7 | 3528.7 | 3332.98 | 3833.28 | -0 (-0.0%) |
-| 2026-12-31 | S4_20EMA_Momentum_Pullback | **TBOTEK.NS** | MC:17772Cr,ROE:17%,DE:0.39,Inst:29% | 1660.6 | 1660.6 | 1560.96 | 1959.51 | +0 (+0.0%) |
+| 2026-12-31 | S4_20EMA_Momentum_Pullback | **TBOTEK.NS** | MC:17772Cr,ROE:17%,DE:0.39,Inst:29% | 1660.6 | 1660.6 | 1560.96 | 1959.51 | -0 (-0.0%) |
 
 ### Mode 2 Closed Trades (Latest 30)
 
