@@ -1,7 +1,7 @@
 # Dual-Mode All-NSE Paper Trading Report (v3.1 - Unlimited Slots)
-**Last Updated (IST):** 2027-01-01 18:56 IST | **Stocks Scanned:** 2086 NSE Equities
+**Last Updated (IST):** 2027-01-01 21:26 IST | **Stocks Scanned:** 2086 NSE Equities
 **Market Regime (Nifty 50 EMA + 18M ROC):** `BOTTOM ZONE AGGRESSIVE (100% Size | 18M ROC: -0.8%)`
-**Today's Signal Funnel:** Raw Signals (S1: 7 | S2: 3 | S3: 36 | S4: 10) -> Master Clean: 20 -> Fundamental Passed: 10 -> Master Bought: 10
+**Today's Signal Funnel:** Raw Signals (S1: 7 | S2: 3 | S3: 36 | S4: 10) -> Master Clean: 10 -> Fundamental Passed: 0 -> Master Bought: 0
 
 ---
 ## MODE 1: Individual 4 Strategies (Unlimited Slots - Rs. 20,000/Trade)
@@ -152,11 +152,11 @@
 | 2027-01-01 | CONFLUENCE:S1+S4 | **EICHERMOT.NS** | MC:242864Cr,PE:41,ROE:25%,Inst:28% | 8846.0 | 8846.0 | 8466.26 | 10287.5 | +0 (+0.0%) |
 | 2027-01-01 | CONFLUENCE:S1+S4 | **SENORES.NS** | MC:5778Cr,PE:41,DE:0.40 | 1254.8 | 1254.8 | 1179.51 | 1480.66 | +0 (+0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **CNL.NS** | MC:1748Cr,PE:25,ROE:21%,DE:0.45 | 1164.5 | 1164.5 | 1073.1 | 1406.2 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **LTTS.NS** | MC:46852Cr,PE:35,ROE:20%,DE:0.08,Inst:14% | 4415.8 | 4415.8 | 4201.46 | 4720.42 | +0 (+0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **LTTS.NS** | MC:46852Cr,PE:35,ROE:20%,DE:0.08,Inst:14% | 4415.8 | 4415.8 | 4201.46 | 4720.42 | -0 (-0.0%) |
 | 2027-01-01 | S1_Master_Breakout_VCP | **FORCEMOT.NS** | MC:37025Cr,PE:31,ROE:29% | 28100.0 | 28100.0 | 26372.95 | 31554.09 | +0 (+0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **GALAXYSURF.NS** | MC:7506Cr,PE:18,DE:0.10,Inst:16% | 2117.1 | 2117.1 | 1975.68 | 2358.28 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **BEML.NS** | MC:21059Cr,PE:36,DE:0.22,Inst:22% | 2528.5 | 2528.5 | 2376.79 | 2983.63 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **NILKAMAL.NS** | MC:2680Cr,PE:17,DE:0.27 | 1790.6 | 1790.6 | 1674.04 | 2037.91 | +0 (+0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **NILKAMAL.NS** | MC:2680Cr,PE:17,DE:0.27 | 1790.6 | 1790.6 | 1674.04 | 2037.91 | -0 (-0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **ENTERO.NS** | MC:7525Cr,DE:0.48,Inst:25% | 1727.4 | 1727.4 | 1594.36 | 1863.87 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **SASKEN.NS** | MC:3444Cr,PE:41,DE:0.13 | 2267.1 | 2267.1 | 2147.8 | 2624.99 | +0 (+0.0%) |
 
@@ -502,30 +502,30 @@
 | 2026-12-31 | S4_20EMA_Momentum_Pullback | **BALRAMCHIN.NS** | 688.4 | 681.9 | 647.1 | 812.31 | -188 (-0.9%) |
 | 2027-01-01 | S1_Master_Breakout_VCP | **SENORES.NS** | 1254.8 | 1254.8 | 1159.63 | 1445.13 | +0 (+0.0%) |
 | 2027-01-01 | S1_Master_Breakout_VCP | **EICHERMOT.NS** | 8846.0 | 8846.0 | 8466.26 | 9605.48 | +0 (+0.0%) |
-| 2027-01-01 | S1_Master_Breakout_VCP | **ASKAUTOLTD.NS** | 654.3 | 654.3 | 605.55 | 751.8 | +0 (+0.0%) |
+| 2027-01-01 | S1_Master_Breakout_VCP | **ASKAUTOLTD.NS** | 654.3 | 654.3 | 605.55 | 751.8 | -0 (-0.0%) |
 | 2027-01-01 | S1_Master_Breakout_VCP | **SJS.NS** | 2322.8 | 2322.8 | 2171.2 | 2625.99 | +0 (+0.0%) |
 | 2027-01-01 | S1_Master_Breakout_VCP | **RKFORGE.NS** | 939.15 | 939.15 | 873.31 | 1070.83 | +0 (+0.0%) |
 | 2027-01-01 | S2_MACD_200EMA_Bounce | **TVSMOTOR.NS** | 4399.0 | 4399.0 | 4047.08 | 4926.88 | +0 (+0.0%) |
 | 2027-01-01 | S2_MACD_200EMA_Bounce | **NPST.NS** | 1747.8 | 1747.8 | 1607.98 | 1957.54 | +0 (+0.0%) |
 | 2027-01-01 | S2_MACD_200EMA_Bounce | **JSWINFRA.NS** | 332.35 | 332.35 | 316.54 | 356.06 | +0 (+0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **CNL.NS** | 1164.5 | 1164.5 | 1073.1 | 1406.2 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **63MOONS.NS** | 839.55 | 839.55 | 794.88 | 1026.63 | +0 (+0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **63MOONS.NS** | 839.55 | 839.55 | 794.88 | 1026.63 | -0 (-0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **DELTACORP.NS** | 73.25 | 73.25 | 70.56 | 88.51 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **NILKAMAL.NS** | 1790.6 | 1790.6 | 1674.04 | 2037.91 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **PATELRMART.NS** | 227.68 | 227.68 | 211.68 | 256.35 | +0 (+0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **NILKAMAL.NS** | 1790.6 | 1790.6 | 1674.04 | 2037.91 | -0 (-0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **PATELRMART.NS** | 227.68 | 227.68 | 211.68 | 256.35 | -0 (-0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **DCBBANK.NS** | 202.16 | 202.16 | 185.61 | 222.75 | +0 (+0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **GALAXYSURF.NS** | 2117.1 | 2117.1 | 1975.68 | 2358.28 | +0 (+0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **SHARDAMOTR.NS** | 1136.9 | 1136.9 | 1062.32 | 1212.16 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **TIIL.NS** | 2721.2 | 2721.2 | 2544.18 | 2902.68 | +0 (+0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **TIIL.NS** | 2721.2 | 2721.2 | 2544.18 | 2902.68 | -0 (-0.0%) |
 | 2027-01-01 | S3_Channel_Support_Swing | **SKFINDUS.NS** | 2637.3 | 2637.3 | 2499.0 | 2835.26 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **ARTEMISMED.NS** | 326.3 | 326.3 | 310.86 | 351.4 | +0 (+0.0%) |
-| 2027-01-01 | S3_Channel_Support_Swing | **LTTS.NS** | 4415.8 | 4415.8 | 4201.46 | 4720.42 | +0 (+0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **ARTEMISMED.NS** | 326.3 | 326.3 | 310.86 | 351.4 | -0 (-0.0%) |
+| 2027-01-01 | S3_Channel_Support_Swing | **LTTS.NS** | 4415.8 | 4415.8 | 4201.46 | 4720.42 | -0 (-0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **SSWL.NS** | 514.15 | 514.15 | 483.3 | 606.7 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **ZOTA.NS** | 1464.4 | 1464.4 | 1376.54 | 1727.99 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **SENORES.NS** | 1254.8 | 1254.8 | 1179.51 | 1480.66 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **EICHERMOT.NS** | 8846.0 | 8846.0 | 8365.5 | 10287.5 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **SJS.NS** | 2322.8 | 2322.8 | 2199.19 | 2693.64 | +0 (+0.0%) |
-| 2027-01-01 | S4_20EMA_Momentum_Pullback | **NITINSPIN.NS** | 760.55 | 760.55 | 719.73 | 883.01 | +0 (+0.0%) |
+| 2027-01-01 | S4_20EMA_Momentum_Pullback | **NITINSPIN.NS** | 760.55 | 760.55 | 719.73 | 883.01 | -0 (-0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **BEML.NS** | 2528.5 | 2528.5 | 2376.79 | 2983.63 | +0 (+0.0%) |
 | 2027-01-01 | S4_20EMA_Momentum_Pullback | **SASKEN.NS** | 2267.1 | 2267.1 | 2147.8 | 2624.99 | +0 (+0.0%) |
 
